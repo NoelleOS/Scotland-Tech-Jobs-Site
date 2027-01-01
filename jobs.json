@@ -1,6 +1,348 @@
 {
-  "updated": "2026-12-31T15:06:10.061Z",
+  "updated": "2027-01-01T15:38:27.531Z",
   "jobs": [
+    {
+      "id": "6028158497",
+      "title": "Data Engineer",
+      "company": "Hackajob Ltd",
+      "logo": "HL",
+      "city": "Glasgow",
+      "category": "Data & AI",
+      "type": "On-site",
+      "salary": "£65k – £65k",
+      "tags": [
+        "Scala"
+      ],
+      "description": "Our client is a leading British bank. Join us at our client as a Data Engineer, where you will play a key role in transforming and modernising our financial risk and capital technology platforms. This is an exciting opportunity to take ownership of the redesign and rebuild of complex, large-scale data systems that support critical banking operations. You will combine technical expertise with strategic thinking to design, develop and deliver scalable solutions, working with engineering teams acr…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028158497?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=EA2234CC0EA9A90E10FB7E0AAD119B85D6DB1125",
+      "featured": false,
+      "date": "2027-01-01T14:33:32Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028088961",
+      "title": "Senior Software Developer and Scrum Master",
+      "company": "BAE Systems",
+      "logo": "BS",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£47k – £47k",
+      "tags": [],
+      "description": "Job Title: Senior Software Developer and Scrum Master Location: Various locations across the UK and Scotland hybrid – 1 day on site depending on business needs. We offer a range of hybrid and flexible working arrangements – please speak to your recruiter about the options for this particular role Salary: Circa £68,500 depending on skills and experience Who we are: Join BAE Systems and you’ll be part of something bigger. As a valued member of our global colleague network, you’ll bring your uniqu…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028088961?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=37A0E21B0F3565123DF9B7D107EEA1352732D939",
+      "featured": false,
+      "date": "2027-01-01T13:40:13Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028088770",
+      "title": "Senior Software Developer and Scrum Master",
+      "company": "BAE Systems",
+      "logo": "BS",
+      "city": "Scotland",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£61k – £61k",
+      "tags": [],
+      "description": "Job Title: Senior Software Developer and Scrum Master Location: Various locations across the UK and Scotland hybrid – 1 day on site depending on business needs. We offer a range of hybrid and flexible working arrangements – please speak to your recruiter about the options for this particular role Salary: Circa £68,500 depending on skills and experience Who we are: Join BAE Systems and you’ll be part of something bigger. As a valued member of our global colleague network, you’ll bring your uniqu…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028088770?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=8E639957DAE1213775AC99B3BB8F6E117401533A",
+      "featured": false,
+      "date": "2027-01-01T13:40:12Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028088817",
+      "title": "Senior Software Developer and Scrum Master",
+      "company": "BAE Systems",
+      "logo": "BS",
+      "city": "Scotland",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£67k – £67k",
+      "tags": [],
+      "description": "Job Title: Senior Software Developer and Scrum Master Location: Various locations across the UK and Scotland hybrid – 1 day on site depending on business needs. We offer a range of hybrid and flexible working arrangements – please speak to your recruiter about the options for this particular role Salary: Circa £68,500 depending on skills and experience Who we are: Join BAE Systems and you’ll be part of something bigger. As a valued member of our global colleague network, you’ll bring your uniqu…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028088817?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B8EF7370F880144D2991744B8C9F610C1670FF18",
+      "featured": false,
+      "date": "2027-01-01T13:40:12Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028088820",
+      "title": "Senior Software Developer and Scrum Master",
+      "company": "BAE Systems",
+      "logo": "BS",
+      "city": "Scotland",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£59k – £59k",
+      "tags": [],
+      "description": "Job Title: Senior Software Developer and Scrum Master Location: Various locations across the UK and Scotland hybrid – 1 day on site depending on business needs. We offer a range of hybrid and flexible working arrangements – please speak to your recruiter about the options for this particular role Salary: Circa £68,500 depending on skills and experience Who we are: Join BAE Systems and you’ll be part of something bigger. As a valued member of our global colleague network, you’ll bring your uniqu…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028088820?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=D10B4A90D2BE640C323AD12F6E7DAE225067FCED",
+      "featured": false,
+      "date": "2027-01-01T13:40:12Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028032305",
+      "title": "Head of Region",
+      "company": "Change Digital – Digital & Tech Recruitment",
+      "logo": "CD",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£72k – £72k",
+      "tags": [],
+      "description": "Head of Region - Scotland Are you an established consulting leader with a strong network across Scotland and a passion for AI, Data & Digital transformation? We're looking for an ambitious regional leader to drive growth, shape strategy, and build market presence across Scotland for a highly respected Data & AI consultancy. This is a rare opportunity to take ownership of a regional business unit, combining leadership, commercial growth, client engagement, and delivery excellence. Edinburgh base…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028032305?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=22AE37066FA8C608792B793C228BCBCA400EF216",
+      "featured": false,
+      "date": "2027-01-01T13:26:50Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028031651",
+      "title": "Software Engineering Manager",
+      "company": "Leo Recruitment Limited",
+      "logo": "LR",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£62k – £62k",
+      "tags": [
+        "Go",
+        "Rust"
+      ],
+      "description": "Software Engineering Manager Location: Glasgow (hybrid working – 1 day per week remote working) Salary: £75,000 per annum Contract: Permanent, full time The Opportunity What could you achieve with the trust to shape the technical direction of a growing SaaS business, and the autonomy to lead a team that brings it to life? This role offers both. As Software Engineering Manager, you’ll guide a cross-functional team of up to 20 individuals, and influence the architecture, quality and delivery of b…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028031651?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=3328E706B3DA2CD0AA2C3F8E4FFBF413D8331DA2",
+      "featured": false,
+      "date": "2027-01-01T13:26:43Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028030672",
+      "title": "Business Data Analyst",
+      "company": "Athsai",
+      "logo": "AT",
+      "city": "Scotland",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£57k – £57k",
+      "tags": [
+        "AWS"
+      ],
+      "description": " Role: Business Analyst – Data Salary: £300 Daily Rate OUTSIDE IR35 6 months Contract Location: London/Remote Clearance: BPSS Job Title: Data Business Analyst Specialisms: AWS | Data Integration | Power BI | Tableau Location: England – Remote Employment Type: Contract Job Overview We are seeking an experienced Data Business Analyst to support data transformation, integration and business intelligence initiatives within an AWS cloud environment. The successful candidate will work closely with bu…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028030672?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=6B53F2C0E008B2111A68C44316305DA344C8E1C2",
+      "featured": false,
+      "date": "2027-01-01T13:26:27Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028026849",
+      "title": "Software Developer",
+      "company": "Aspen Technology",
+      "logo": "AT",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£41k – £41k",
+      "tags": [],
+      "description": "The driving force behind our success has always been the people of AspenTech. What drives us, is our aspiration, our desire and ambition to keep pushing the envelope, overcoming any hurdle, challenging the status quo to continually find a better way. You will experience these qualities of passion, pride and aspiration in many ways — from a rich set of career development programs to support of community service projects to social events that foster fun and relationship building across our global…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028026849?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=212D5FB565141ED8526EA03F2D267D6B32DB96FC",
+      "featured": false,
+      "date": "2027-01-01T13:25:38Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028026485",
+      "title": "Data Centre Engineer - Glasgow",
+      "company": "Spencer Ogden",
+      "logo": "SO",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£39k – £39k",
+      "tags": [
+        "Go"
+      ],
+      "description": "JOB DESCRIPTION Position: Data Centre Engineer - Glasgow Company Profile Our client is a privately funded, Scottish company, started by people who have a desire to innovate. Their team has over 30 years' experience designing, selling and operating data centres and Cloud services to deliver IT transformation. They own and operate Scotland's largest, energy-efficient data centres from their sites in Chapelhall and Glasgow. They also operate in third-party data centres in the UK, delivering servic…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028026485?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=A8DFA96210E1733E8CD1A215C43E4534A35C8E8F",
+      "featured": false,
+      "date": "2027-01-01T13:25:34Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028024780",
+      "title": "Embedded Software Engineer",
+      "company": "CAME UK",
+      "logo": "CU",
+      "city": "Scotland",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£42k – £42k",
+      "tags": [],
+      "description": "CAME UK (Entrotec Divison) - Embedded Software Engineer Livingston Are you an experienced Embedded Software Engineer? with a passion for innovation and customer-centric solutions? Do you thrive in a collaborative environment where your expertise and skills can drive success? If so, we have an exciting opportunity for you to join our Product Development Team as an Embedded Software Engineer! About Us: CAME are an international company manufacturing a range of specialist security products, primar…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028024780?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=5D68782BAE0D8602268CF9D2D469B6EE85A37006",
+      "featured": false,
+      "date": "2027-01-01T13:25:17Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6028024341",
+      "title": "Full Stack Engineer",
+      "company": "Head Resourcing",
+      "logo": "HR",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£66k – £66k",
+      "tags": [
+        "Go"
+      ],
+      "description": "Lead Full Stack Engineer- Edinburgh/ Hybrid Head Resourcing is working with a Digital Transformation Consultancy who are looking to build their presence in Edinburgh. They are seeking an experienced Lead Full Stack Software Engineer to help design, build, and deliver digital solutions for high-profile public and private sector clients. This is an opportunity to join a collaborative, technology-led consultancy delivering meaningful tech4good projects across areas such as healthcare, civil defenc…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6028024341?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=33AEC75BC0A36B05335D5942BDD07DF472BB6150",
+      "featured": false,
+      "date": "2027-01-01T13:25:13Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6027789460",
+      "title": "Embedded Software Engineer",
+      "company": "ZENOVO LTD",
+      "logo": "ZL",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£45k – £55k",
+      "tags": [
+        "Linux"
+      ],
+      "description": "Job Title: Embedded Software Engineer Location: Edinburgh (Hybrid) Salary: Up to £55k (DOE) We’re looking for a talented and motivated Embedded Software Engineer to join a multi-disciplinary engineering team. This is an exciting opportunity to design, implement, and test embedded software across a range of microcontrollers, microprocessors, and Linux-based systems, contributing to innovative products and solutions. About the Role Design, develop, test, and maintain embedded software using C/C++…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6027789460?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=452A4FA8DDF277CE45B919A455D25BB91155B00D",
+      "featured": false,
+      "date": "2027-01-01T10:41:28Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6027763467",
+      "title": "Data Engineer",
+      "company": "Barclays",
+      "logo": "BA",
+      "city": "Glasgow",
+      "category": "Data & AI",
+      "type": "On-site",
+      "salary": "£55k – £55k",
+      "tags": [],
+      "description": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocit…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6027763467?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=816BCC767176AD984CB10F5A691284809BB27D7D",
+      "featured": false,
+      "date": "2027-01-01T10:20:43Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6027099537",
+      "title": "Infrastructure Specialist zMQ",
+      "company": "Lloyds Banking Group",
+      "logo": "LB",
+      "city": "Edinburgh",
+      "category": "DevOps & Cloud",
+      "type": "Hybrid",
+      "salary": "£49k – £54k",
+      "tags": [],
+      "description": "End Date Thursday 14 January 2027 Salary Range &pound;48,987 - &pound;54,430 We support flexible working &ndash; click here for more information on flexible working options Flexible Working Options Hybrid Working, Job Share Job Description Summary Infrastructure Specialist z MQ Job Description JOB TITLE: Infrastructure Specialist zMQ SALARY: &pound;48,987 &ndash; &pound;54,430 LOCATION(S): Edinburgh, Manchester, or Leeds HOURS: &nbsp;Full-time &ndash; 35 hours per week WORKING PATTERN: &nbsp;Ou…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6027099537?utm_medium=api&utm_source=3e8468e0",
+      "featured": false,
+      "date": "2027-01-01T03:47:58Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6027073093",
+      "title": "Senior Delivery Manager",
+      "company": "Hackajob Ltd",
+      "logo": "HL",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£71k – £71k",
+      "tags": [
+        "AWS",
+        "Rust"
+      ],
+      "description": "Our client is a leading IT services and digital transformation consultancy. Company Description Our client has celebrated 30 years in business and continues to be trusted by global brands to deliver technology and transformation solutions that drive customer success. Our deep expertise enables our customers to navigate the rapidly evolving technology landscape. We foster strong partnerships with global technology leaders including Anthropic, Microsoft, AWS, Oracle, Red Hat, OutSystems, Snowflak…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6027073093?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=D453AEEAD15D927243B57D4573C2480885797158",
+      "featured": false,
+      "date": "2027-01-01T02:36:23Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6026832376",
+      "title": "C++ Software Engineer",
+      "company": "ALTEN",
+      "logo": "AL",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£47k – £47k",
+      "tags": [],
+      "description": "Job Description Join our team as an Software Engineer and contribute to the development of complex, safety‑critical embedded software for defence and other highly regulated engineering environments. You will be involved in the design, development, and integration of high‑integrity software, working on technically challenging systems where quality, robustness, and reliability are critical. This is a hands‑on, on‑site role within a fast‑moving programme, working alongside multi‑disciplinary engin…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6026832376?utm_medium=api&utm_source=3e8468e0",
+      "featured": false,
+      "date": "2026-12-31T20:11:50Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6026596200",
+      "title": "Junior Software Engineer, Data Analytics & Insights",
+      "company": "NCR Atleos",
+      "logo": "NA",
+      "city": "Dundee",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£41k – £41k",
+      "tags": [
+        "Python"
+      ],
+      "description": "Development and maintenance of reporting and analytics solutions for business performance insights. What you will do Build and maintain data models, dashboards and reports for business insights Use Python for data processing, automation and analysis activities Collaborate with stakeholders to understand data requirements Assist with development of data pipelines and workflows What they look for Bachelor&x27;s degree in Computer Science or… Full job description and one-click apply on Keywordise.",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6026596200?utm_medium=api&utm_source=3e8468e0",
+      "featured": false,
+      "date": "2026-12-31T15:14:56Z",
+      "source": "adzuna"
+    },
     {
       "id": "6026271963",
       "title": "Senior Mobile Security Developer",
@@ -20,24 +362,6 @@
       "source": "adzuna"
     },
     {
-      "id": "6026038979",
-      "title": "Digital Product Manager Apprentice - Edinburgh",
-      "company": "Lloyds Banking Group",
-      "logo": "LB",
-      "city": "Edinburgh",
-      "category": "Product",
-      "type": "On-site",
-      "salary": "£27k – £27k",
-      "tags": [],
-      "description": "Please note, this site is only for external candidate applications. If you currently work for Lloyds Banking Group please apply via the internal career site. Please note: In order to complete an apprenticeship there needs to be a significant learning need. You need to consider your previous qualifications or significant relevant work experience which may mean you cannot proceed with this application. End Date Friday 05 February 2027 We support flexible working &ndash; click here for more inform…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6026038979?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-31T03:46:04Z",
-      "source": "adzuna"
-    },
-    {
       "id": "6025956367",
       "title": "Dev Ops Engineer",
       "company": "Robert Walters",
@@ -54,7 +378,7 @@
       "description": "Contract DevOps Engineer | Azure | Edinburgh | Inside IR35 Location: Edinburgh, Hybrid (ideally 2 days onsite per week) Contract: Initial duration TBC Start: ASAP Experienced DevOps Engineer to join a growing technology team, supporting the development, deployment and ongoing management of secure, scalable cloud solutions. This is an excellent opportunity to work within a collaborative technical environment, helping improve cloud infrastructure, automate deployments and strengthen DevOps practi…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6025956367?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6025956367?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=B9A4EF9CB54A8A35439E6EFAD78BEABBBD93C72B",
       "featured": false,
       "date": "2026-12-30T23:28:33Z",
       "source": "adzuna"
@@ -72,7 +396,7 @@
       "description": "Are you an experienced Data Product Manager who thrives on solving complex challenges and turning data into products that deliver real business value? At Specsavers, we're looking for a Data Product Manager to join our Data team and play a key role in shaping how data supports some of our most exciting business and technology transformation initiatives. This is a fantastic opportunity to lead a portfolio of data products, influence strategic decisions and help shape the future of data across ou…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6025077143?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6025077143?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=F241C153C04123A9548CA070FB5DA6FD41B54BD7",
       "featured": false,
       "date": "2026-12-30T04:36:23Z",
       "source": "adzuna"
@@ -171,64 +495,6 @@
       "source": "adzuna"
     },
     {
-      "id": "6023685120",
-      "title": "Embedded Software Engineer",
-      "company": "ZENOVO LTD",
-      "logo": "ZL",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "Hybrid",
-      "salary": "£45k – £55k",
-      "tags": [
-        "Linux"
-      ],
-      "description": "Job Title: Embedded Software Engineer Location: Edinburgh (Hybrid) Salary: Up to £55k (DOE) We’re looking for a talented and motivated Embedded Software Engineer to join a multi-disciplinary engineering team. This is an exciting opportunity to design, implement, and test embedded software across a range of microcontrollers, microprocessors, and Linux-based systems, contributing to innovative products and solutions. About the Role Design, develop, test, and maintain embedded software using C/C++…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6023685120?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-28T16:27:06Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6023673864",
-      "title": "AI Engineer",
-      "company": "Hackajob Ltd",
-      "logo": "HL",
-      "city": "Glasgow",
-      "category": "Data & AI",
-      "type": "On-site",
-      "salary": "£63k – £63k",
-      "tags": [
-        "Scala"
-      ],
-      "description": "Our client is a leading British bank. We are seeking a skilled AI Engineer at our client to develop and implement machine learning and AI solutions that strengthen our ability to detect financial crime, prevent fraud, and safeguard our customers. Working closely with data scientists, engineers, and senior technical colleagues, you will contribute to scalable ML pipelines, agentic AI systems, production-grade model code, and robust monitoring solutions. You will support delivery across the AI/ML…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6023673864?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-28T15:02:22Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6023583505",
-      "title": "Transaction Monitoring Optimisation Senior Specialist - M&G plc.",
-      "company": "M&G plc.",
-      "logo": "MP",
-      "city": "Stirling",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£48k – £48k",
-      "tags": [],
-      "description": "At M&G, our purpose is to give everyone real confidence to put their money to work. With a heritage dating back more than 175 years, we have a long history of innovation in savings and investments, combining asset management and insurance expertise to offer a wide range of solutions. Our two distinct operating segments, Asset Management and Life, work together to provide access to balanced, long-term investment and savings solutions. Through telling it like it is, owning it now and moving it fo…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6023583505?se=cICkrysF8hGg1qx9S6SLtA&utm_medium=api&utm_source=3e8468e0&v=B9F0B956513D5E608BB5BE07F6821F8F7EB50C27",
-      "featured": false,
-      "date": "2026-12-28T13:07:49Z",
-      "source": "adzuna"
-    },
-    {
       "id": "6023523394",
       "title": "Data Cabling Engineer",
       "company": "north tech1",
@@ -284,7 +550,7 @@
       "description": "Head of AI - 12 to 24 month fixed-term Aberdeen | Hybrid Working (8 days per month from home) £75,000 - £90,000 10% Pension, Private Healthcare, Dentalcare An excellent opportunity for an experienced manager, focussed on AI Development to take the lead in shaping and delivering an organisation's AI strategy. The organisation is already six months into its AI journey, supported by an external AI consultant who has helped establish the foundations for wider adoption. There has been excellent take…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6021293818?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6021293818?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=55B7CCC575B0849920FB18BE7060173C84C49BB3",
       "featured": false,
       "date": "2026-12-25T23:15:57Z",
       "source": "adzuna"
@@ -308,26 +574,6 @@
       "source": "adzuna"
     },
     {
-      "id": "6020355525",
-      "title": "Digital & AI Optimisation Lead (Environment  Energy)",
-      "company": "AECOM",
-      "logo": "AE",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£57k – £57k",
-      "tags": [
-        "Rust"
-      ],
-      "description": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infr…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6020355525?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-25T04:12:19Z",
-      "source": "adzuna"
-    },
-    {
       "id": "6020355574",
       "title": "Digital & AI Optimisation Lead (Environment  Energy)",
       "company": "AECOM",
@@ -343,6 +589,26 @@
       "requirements": [],
       "perks": [],
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/6020355574?utm_medium=api&utm_source=3e8468e0",
+      "featured": false,
+      "date": "2026-12-25T04:12:19Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6020355525",
+      "title": "Digital & AI Optimisation Lead (Environment  Energy)",
+      "company": "AECOM",
+      "logo": "AE",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£57k – £57k",
+      "tags": [
+        "Rust"
+      ],
+      "description": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world's most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infr…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6020355525?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-12-25T04:12:19Z",
       "source": "adzuna"
@@ -487,24 +753,6 @@
       "source": "adzuna"
     },
     {
-      "id": "6019708626",
-      "title": "AI Engineer",
-      "company": "Barclays",
-      "logo": "BA",
-      "city": "Glasgow",
-      "category": "Data & AI",
-      "type": "On-site",
-      "salary": "£57k – £57k",
-      "tags": [],
-      "description": "Job Description Purpose of the role To design, develop, implement, and support mathematical, statistical, and machine learning models and analytics used in business decision-making Accountabilities Design analytics and modelling solutions to complex business problems using domain expertise. Collaboration with technology to specify any dependencies required for analytical solutions, such as data, development environments and tools. Development of high performing, comprehensively documented analy…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6019708626?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=9E8CA61455ABD6F2095AC489162E0B69154B4AA5",
-      "featured": false,
-      "date": "2026-12-24T10:25:33Z",
-      "source": "adzuna"
-    },
-    {
       "id": "6019708261",
       "title": "GitLab Platform Engineer",
       "company": "Barclays",
@@ -519,7 +767,7 @@
       "description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6019708261?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=17A9197D8E773A0FAD31B2B8A2DD63AD1AC4503F",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6019708261?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=17A9197D8E773A0FAD31B2B8A2DD63AD1AC4503F",
       "featured": false,
       "date": "2026-12-24T10:22:37Z",
       "source": "adzuna"
@@ -537,7 +785,7 @@
       "description": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocit…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6019702296?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=C40164F50FB93C2814324C19044EE103A0DBE55A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6019702296?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=C40164F50FB93C2814324C19044EE103A0DBE55A",
       "featured": false,
       "date": "2026-12-24T10:06:48Z",
       "source": "adzuna"
@@ -580,26 +828,6 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/6019590612?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-12-24T08:03:05Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6019558351",
-      "title": "Senior Capacity Intelligence Analyst, Network Strategy & Performance",
-      "company": "Amazon UK Services Ltd.",
-      "logo": "AU",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£78k – £78k",
-      "tags": [
-        "Go"
-      ],
-      "description": "As Senior Capacity Intelligence Analyst, you will own end-to-end network planning for Amazon's Customer Service network, including outsourced (Global Outsourcing) sites. You will work at the intersection of data, strategy, and operations — translating complex demand signals into accurate staffing plans that protect customer experience while delivering cost efficiency. You will operate independently, managing ambiguity with rigor and judgment. You will partner closely with CS Operations, Global …",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6019558351?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-24T07:27:59Z",
       "source": "adzuna"
     },
     {
@@ -914,24 +1142,6 @@
       "source": "adzuna"
     },
     {
-      "id": "6018107481",
-      "title": "Software Developer",
-      "company": "AspenTech",
-      "logo": "AS",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£41k – £41k",
-      "tags": [],
-      "description": "The driving force behind our success has always been the people of AspenTech. What drives us, is our aspiration, our desire and ambition to keep pushing the envelope, overcoming any hurdle, challenging the status quo to continually find a better way. You will experience these qualities of passion, pride and aspiration in many ways — from a rich set of career development programs to support of community service projects to social events that foster fun and relationship building across our global…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6018107481?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-23T10:30:22Z",
-      "source": "adzuna"
-    },
-    {
       "id": "6018107446",
       "title": "Senior Cloud Engineer",
       "company": "Morgan Stanley",
@@ -1008,9 +1218,29 @@
       "description": "Description Shape how a critical analytics platform evolves at JPMorganChase while delivering programs that matter. You will lead complex, cross-functional initiatives from start to finish and turn technical strategy into measurable outcomes. If you thrive in ambiguity and enjoy modernizing platforms and driving artificial intelligence innovation at scale, you will find plenty of room to grow here. As a Lead Technical Program Manager at JPMorganChase within the Athena platform team in the Comme…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6018099504?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=FFFA834041F6BDD342C391465CC9E0440F855ACF",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6018099504?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=FFFA834041F6BDD342C391465CC9E0440F855ACF",
       "featured": false,
       "date": "2026-12-23T10:12:08Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6018022293",
+      "title": "Lead Platform Engineer - Cloud Foundry & Kubernetes",
+      "company": "Hackajob Ltd",
+      "logo": "HL",
+      "city": "Glasgow",
+      "category": "DevOps & Cloud",
+      "type": "On-site",
+      "salary": "£58k – £58k",
+      "tags": [
+        "Kubernetes"
+      ],
+      "description": "Our client is a leading global investment bank. JOB DESCRIPTION Build the platforms that thousands of developers rely on to ship software with speed and confidence. You'll join a core engineering team that operates one of the world's largest Cloud Foundry environments and automates everything we can. If you enjoy owning complex initiatives end-to-end, reducing toil through infrastructure as code, and keeping critical platforms secure and resilient, this role is for you. You'll have the opportun…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6018022293?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=CDF8BC687126383E3A6A74953BAD2E2746BE4627",
+      "featured": false,
+      "date": "2026-12-23T07:45:40Z",
       "source": "adzuna"
     },
     {
@@ -1046,7 +1276,7 @@
       "description": "At M&G, our purpose is to give everyone real confidence to put their money to work. With a heritage dating back more than 175 years, we have a long history of innovation in savings and investments, combining asset management and insurance expertise to offer a wide range of solutions. Our two distinct operating segments, Asset Management and Life, work together to provide access to balanced, long-term investment and savings solutions. Through telling it like it is, owning it now and moving it fo…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6017099408?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=B6D97A82C3200AE9E68A772BD40C20BB5360BD4C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6017099408?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B6D97A82C3200AE9E68A772BD40C20BB5360BD4C",
       "featured": false,
       "date": "2026-12-22T12:45:25Z",
       "source": "adzuna"
@@ -1064,7 +1294,7 @@
       "description": "At M&G, our purpose is to give everyone real confidence to put their money to work. With a heritage dating back more than 175 years, we have a long history of innovation in savings and investments, combining asset management and insurance expertise to offer a wide range of solutions. Our two distinct operating segments, Asset Management and Life, work together to provide access to balanced, long-term investment and savings solutions. Through telling it like it is, owning it now and moving it fo…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6017099319?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=54FF75AE11AEF6AE95D87C7B49F1A389EE8CA4A1",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6017099319?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=54FF75AE11AEF6AE95D87C7B49F1A389EE8CA4A1",
       "featured": false,
       "date": "2026-12-22T12:45:20Z",
       "source": "adzuna"
@@ -1144,7 +1374,7 @@
       "description": "Become part of a mission-driven digital team helping to build reliable, secure and scalable digital services that support economic growth across the UK. The Department for Business, Innovation, Science and Trade (BIST), in partnership with Inspire People, is seeking a Lead Site Reliability Engineer with experience leading and developing engineers, strong DevOps and Site Reliability Engineering expertise, cloud platform experience, infrastructure-as-code capability and a passion for building res…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6016843033?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6016843033?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=5ED6CE9BC5DE40129EAB28AF607179033AEFA834",
       "featured": false,
       "date": "2026-12-22T07:47:38Z",
       "source": "adzuna"
@@ -1220,27 +1450,9 @@
       "description": "Head of AI - 12 to 24 month fixed-term Aberdeen | Hybrid Working (8 days per month from home) £75,000 - £90,000 10% Pension, Private Healthcare, Dentalcare An excellent opportunity for an experienced manager, focussed on AI Development to take the lead in shaping and delivering an organisation's AI strategy. The organisation is already six months into its AI journey, supported by an external AI consultant who has helped establish the foundations for wider adoption. There has been excellent take…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6015843519?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6015843519?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=C74204E9C737120796F090F30B175F05B21DDE7C",
       "featured": false,
       "date": "2026-12-21T12:47:22Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6013814475",
-      "title": "Solution Analyst III",
-      "company": "JPMorganChase",
-      "logo": "JP",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£59k – £59k",
-      "tags": [],
-      "description": "Join our dynamic team to revolutionize how technology intersects with business. Your analytical skills and tech-savviness will be pivotal in creating impactful solutions. As a Solutions Analyst III in Core Data Engineering Team, you will aid in bridging the gap between product owners, business, operations, and software developers by leveraging your technical fluency and strong analytical reasoning skills. Your responsibilities will include eliciting and documenting business and data flow requir…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6013814475?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-20T23:04:08Z",
       "source": "adzuna"
     },
     {
@@ -1258,7 +1470,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Senior Lead Software Engineer at JPMorganChase within the Atlas On Premise and Next Generation Infrastructure team, you will be a seasoned member of a small, high-paced agile team spanning the UK, Ireland and the US. You will play a pivotal role in delivering a first-class private cloud offering, focusing on enabling multiple hypervisor platforms and striving for a …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6012178916?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=23AB5D5A57647C511EBF35DBFA9E9D5B89760811",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6012178916?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=23AB5D5A57647C511EBF35DBFA9E9D5B89760811",
       "featured": false,
       "date": "2026-12-20T10:21:31Z",
       "source": "adzuna"
@@ -1314,7 +1526,7 @@
       "description": "Systems Engineer - Aberdeen We're working with a well-established, global technology business to recruit a Systems Engineer for its Aberdeen-based team. The company builds advanced positioning products and services that support offshore and marine operations worldwide, combining specialist hardware with sophisticated software. This is a chance to join a technically strong, collaborative engineering function where your work turns customer needs into real products used in demanding environments. …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6010757333?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6010757333?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=0130C1D1C50953E27848907EDDAC606404FFE180",
       "featured": false,
       "date": "2026-12-19T07:16:51Z",
       "source": "adzuna"
@@ -1389,9 +1601,29 @@
       "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6009523209?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=A3EDBA7F55846F0FC979658D14E7EF9CDDAAB961",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6009523209?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=A3EDBA7F55846F0FC979658D14E7EF9CDDAAB961",
       "featured": false,
       "date": "2026-12-18T10:30:22Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "6009327224",
+      "title": "Applied AIML Lead-Platform AI Acceleration",
+      "company": "Hackajob Ltd",
+      "logo": "HL",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£58k – £58k",
+      "tags": [
+        "Scala"
+      ],
+      "description": "Our client is a leading global investment bank. JOB DESCRIPTION The Applied Artificial Intelligence and Machine Learning (Applied AI/ML) team within Infrastructure Platforms is transforming how the firm delivers strategic infrastructure platforms-based solutions—both by applying AI/ML within engineering workflows and by building scalable AI hosting platforms and capabilities for enterprise use. As an Applied ML and Generative Lead within our client, you will operate as a hands-on engineering le…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6009327224?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=7B64B243CD4321C55B8F4BAE5B1A5507C9378868",
+      "featured": false,
+      "date": "2026-12-18T07:16:26Z",
       "source": "adzuna"
     },
     {
@@ -1410,27 +1642,6 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/6009096641?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-12-18T04:06:31Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6008771047",
-      "title": "UX Designer",
-      "company": "Harvey Nash",
-      "logo": "HN",
-      "city": "Glasgow",
-      "category": "Design & UX",
-      "type": "On-site",
-      "salary": "£104k – £117k",
-      "tags": [
-        "Go",
-        "Agile"
-      ],
-      "description": "UX Designers - PubSec - Inside IR35 - Edinburgh/Glasgow Market Rates Duration - 3 months We are looking for an experienced UX Designer to support the design and delivery of accessible, user-centred digital services within a complex public sector environment. The successful candidate will have extensive experience in UX design, a strong understanding of agile methodologies and the ability to deliver effective design solutions within fast-paced, multidisciplinary teams. You will work closely with…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6008771047?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-17T20:17:13Z",
       "source": "adzuna"
     },
     {
@@ -1605,49 +1816,9 @@
       "description": "Senior Infrastructure & Cloud Security Engineer Location: Edinburgh (Hybrid – 2 days onsite per week) Salary: £55,000  10–12% annual bonus Benefits: Excellent benefits package and annual salary review The Opportunity We are looking for an experienced Senior Infrastructure & Cloud Security Engineer to join a growing Technology team within a leading professional services organisation. This is an excellent opportunity for someone with a strong background across infrastructure, cloud platforms, net…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6008097504?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008097504?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=4D4A8FEEBA8EA78EA472062AA072602A78ABC0CD",
       "featured": false,
       "date": "2026-12-17T10:31:14Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6008079595",
-      "title": "Product Delivery Director - Compute Infrastructure Platforms - Executive Director",
-      "company": "JPMorganChase",
-      "logo": "JP",
-      "city": "Glasgow",
-      "category": "DevOps & Cloud",
-      "type": "On-site",
-      "salary": "£80k – £80k",
-      "tags": [],
-      "description": "Description Are you ready to make an impact at the core of infrastructure modernization? As a Product Delivery Director for Compute Infrastructure, you are a key leader responsible for orchestrating the end-to-end delivery of foundational compute platforms and services. You will act as the voice of the customer, ensuring that infrastructure solutions deliver real value, reliability, and performance. Drawing on your deep understanding of infrastructure product delivery, you will guide successful…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008079595?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=0FA758F995F7F0B67A30A6EF094B06ADAEFF56FE",
-      "featured": false,
-      "date": "2026-12-17T10:26:32Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6008065262",
-      "title": "Software Engineer III | Java/ Angular",
-      "company": "JPMorganChase",
-      "logo": "JP",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£63k – £63k",
-      "tags": [
-        "Angular",
-        "Java",
-        "Agile"
-      ],
-      "description": "Description Are you ready to build applications that help protect and strengthen a global firm? Join a collaborative, curious team where you can grow your technical skills, take on new challenges, and build a career across Corporate Technology. You will work alongside experienced engineers who support your development every step of the way. As a Software Engineer III at JPMorganChase within Corporate Technology, Controls and Operational Risk Technology, you are a seasoned member of an agile tea…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008065262?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=88C5EDFFE019D8302DE0F9BB76043CEC15EAB231",
-      "featured": false,
-      "date": "2026-12-17T10:18:15Z",
       "source": "adzuna"
     },
     {
@@ -1663,7 +1834,7 @@
       "description": "Description Are you ready to lead the design and delivery of applications that help protect and strengthen a global firm? Join a collaborative, curious team where you stay hands-on, grow as a technical leader, and shape how we build software. You will have room to expand your influence, mentor others, and build a career across Corporate Technology. As a Lead Software Engineer at JPMorganChase within Corporate Technology, Controls and Operational Risk Technology, you are an integral part of an a…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008055767?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=3368BD16420F486162D8B5D2E064EC2C9A79EB1B",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008055767?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=3368BD16420F486162D8B5D2E064EC2C9A79EB1B",
       "featured": false,
       "date": "2026-12-17T10:10:29Z",
       "source": "adzuna"
@@ -1707,7 +1878,7 @@
       "description": "Description Are you ready to apply your machine learning expertise to work that has a direct impact on a global business? Join a collaborative, fast-paced team where you can build production-grade AI solutions, grow your skills, and take your career in new directions. As an Applied AI ML Senior Associate at JPMorganChase within the Corporate Oversight and Governance Technology team, you are a member of an agile team. You help design and deliver trusted, market-leading technology products in a s…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008043024?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=BD5813ABEF14A002F3C271CB13B45206FC447B34",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6008043024?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=BD5813ABEF14A002F3C271CB13B45206FC447B34",
       "featured": false,
       "date": "2026-12-17T10:02:13Z",
       "source": "adzuna"
@@ -1725,7 +1896,7 @@
       "description": "We don’t just believe in better. We make it happen. Better content. Better products. And better careers. Working in Tech, Product or Data at Sky is about building the next and the new. From broadband to broadcast, streaming to mobile, Sky Stream to Sky Glass, we never stand still. We optimise and innovate. We turn big ideas into the products, content and services millions of people love. And we do it all right here at Sky. Role Overview We are seeking a Senior AI Platform Engineer to join our G…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6007884945?se=LJJYsCsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=2AEC49404C96E8A88C673B10AF20A239445F588F",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6007884945?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=2AEC49404C96E8A88C673B10AF20A239445F588F",
       "featured": false,
       "date": "2026-12-17T07:09:51Z",
       "source": "adzuna"
@@ -1763,7 +1934,7 @@
       "description": "Job Summary: We are seeking a highly skilled Senior Full Stack Developer with a strong background in Java Full stack development to join our dynamic team at Mph-Mph UK Ltd. The ideal candidate will be responsible for designing, developing, and maintaining robust web applications, ensuring high performance and responsiveness to requests from the front-end. This role requires a deep understanding of both front-end and back-end technologies, with a focus on delivering high-quality software solutio…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6007300199?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6007300199?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5341D9323378325D20A96D6880B9AAA22575F642",
       "featured": false,
       "date": "2026-12-16T22:30:54Z",
       "source": "adzuna"
@@ -1867,7 +2038,7 @@
       "description": "Our client is a leading global investment bank. JOB DESCRIPTION We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Public Cloud Lead Software Engineer at our client on the Calypso team, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting criti…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6006146037?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6006146037?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=067B0A9D64DA061DA27458A8A3305139FE481465",
       "featured": false,
       "date": "2026-12-16T10:17:37Z",
       "source": "adzuna"
@@ -1887,7 +2058,7 @@
       "description": "Our client is a leading British bank. Join us at our client as a Data Engineer within our Finance Technology team, where you'll play a key role in developing, enhancing and supporting large-scale data platforms that underpin critical Finance, Risk and Regulatory Reporting processes. Working with modern data engineering technologies, you'll help build scalable solutions, optimise data processing and strengthen the performance and resilience of strategic platforms, including Finance Store and Ent…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6006146052?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6006146052?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=2FE58980943CE20AFFA8FEA30946C6A7859DA7E2",
       "featured": false,
       "date": "2026-12-16T10:17:37Z",
       "source": "adzuna"
@@ -1907,7 +2078,7 @@
       "description": "Our client is a leading global investment bank. JOB DESCRIPTION Build what powers better decisions at scale. In this role, you'll lead multiple engineering teams delivering modern data engineering and business intelligence capabilities that enable critical finance outcomes. You'll create an environment where engineers do their best work—shipping reliably, raising quality, and learning continuously. You'll also help scale responsible, enterprise-authorized AI-assisted engineering practices to un…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6005984878?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6005984878?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=45A5A5B3B2D8427E707371BDDA3EE6892279224B",
       "featured": false,
       "date": "2026-12-16T07:08:04Z",
       "source": "adzuna"
@@ -2086,27 +2257,9 @@
       "description": "Hiring | Senior DevOps / Platform Engineer | Edinburgh | Contract We are looking for a Senior DevOps / Platform Engineer to join a strategic digital transformation programme within the UK financial services sector.  Location: Edinburgh, UK  Working Model: Hybrid – 2–3 days onsite per week  Rate: £500–£525 per day (Inside IR35)  Duration: 6 months contract Key Responsibilities * Design, build and maintain scalable, secure and resilient Azure platforms. * Develop reusable Infrastructure as Code m…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/6003659367?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6003659367?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=409435C7581BEC551BC90B7DB5138C0AB332A048",
       "featured": false,
       "date": "2026-12-14T12:20:49Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "6002358275",
-      "title": "Associate Digital Consultant - Geospatial",
-      "company": "WSP",
-      "logo": "WS",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£52k – £52k",
-      "tags": [],
-      "description": "Description What if you could do the kind of work the world needs? At WSP, you can access our global scale, contribute to landmark projects and connect with the brightest minds in your field to do the best work of your life. You can embrace your curiosity in a culture that celebrates new ideas and diverse perspectives. You can experience a world of opportunity and the chance to shape a career as unique as you. A little more about your role… As an Associate Digital Consultant - Geospatial within…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6002358275?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=9A29CE538A0C0CE456A98C4C8FDA5C96F5DB8117",
-      "featured": false,
-      "date": "2026-12-13T10:29:33Z",
       "source": "adzuna"
     },
     {
@@ -2122,7 +2275,7 @@
       "description": "Description What if you could do the kind of work the world needs? At WSP, you can access our global scale, contribute to landmark projects and connect with the brightest minds in your field to do the best work of your life. You can embrace your curiosity in a culture that celebrates new ideas and diverse perspectives. You can experience a world of opportunity and the chance to shape a career as unique as you. A little more about your role… As a Principal GIS Consultant with WSP, you'll support…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6002335794?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=3563D286A72A73C73A6AD8CA387FD3EC1EC7CA9A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/6002335794?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=3563D286A72A73C73A6AD8CA387FD3EC1EC7CA9A",
       "featured": false,
       "date": "2026-12-13T10:23:55Z",
       "source": "adzuna"
@@ -2356,7 +2509,7 @@
       "description": "Job Description Purpose of the role To participate in the day-to-day activities of the retail banking and data analytics division providing insights and expertise that help senior colleagues make informed decisions, develop new products and services, and identify new market opportunities Accountabilities Execution of small research projects, research to support strategic decision making, preparation of presentations and reports to communicate research findings, collaboration with senior managem…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5997280311?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=CE7281EC1F3654BF2CF49195DCF328652EF294A7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5997280311?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=CE7281EC1F3654BF2CF49195DCF328652EF294A7",
       "featured": false,
       "date": "2026-12-10T10:24:03Z",
       "source": "adzuna"
@@ -2413,9 +2566,126 @@
       "description": "Software Engineer - Quantum Communications / Satellite Technology Location: Onsite in Edinburgh Pay rate: £20.51 per hour PAYE (Plus 12.07% holiday pay in addition) Contract: Expected to run 6-9 months Shift: 37 hours per week. Mon - Thurs: 8.15am - 5.00pm Fri: 8.15am - 1.00pm Are you a Software Engineer looking to work on something genuinely innovative? We are currently recruiting for three Software Engineers at different levels of experience to support an exciting international space programm…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5996453723?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996453723?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=55856A7F8A2FF13DC40F48C1AE52C8F32A301531",
       "featured": false,
       "date": "2026-12-09T19:57:54Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227966",
+      "title": "DevOps Engineer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Edinburgh",
+      "category": "DevOps & Cloud",
+      "type": "Hybrid",
+      "salary": "£53k – £53k",
+      "tags": [
+        "Agile"
+      ],
+      "description": "About The Role FDM is a global business and technology consultancy seeking DevOps Engineers to work for our client within the Financial Services sector. This is initially a 12 month contract with the potential to extend and will be a hybrid role that will be based in Edinburgh. Our client is looking for a hands-on DevOps Engineer to work within cross-functional Agile teams, developing and supporting applications across the business. Youll help development teams adopt continuous integration and …",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227966?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=7ED51050E02A04CD9064015A29424ED5300ACC6A",
+      "featured": false,
+      "date": "2026-12-09T15:58:52Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227958",
+      "title": "Platform Engineer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Edinburgh",
+      "category": "DevOps & Cloud",
+      "type": "Hybrid",
+      "salary": "£54k – £54k",
+      "tags": [],
+      "description": "About The Role FDM is a global business and technology consultancy seeking Platform Engineers to work for our client within the Financial Services sector. This is initially a 6-12 month contract with the potential to extend and will be a hybrid role that will be based in Edinburgh. Our client is seeking an experienced Platform Engineer to help design, build and evolve an enterprise Agentic AI Platform and its supporting engineering services. This is a senior, hands-on technical role combining p…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227958?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=30DEE92A2B4A306CCBD282946A76FA83F650A8E3",
+      "featured": false,
+      "date": "2026-12-09T15:58:52Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227954",
+      "title": "Java Developer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£52k – £52k",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "description": "About The Role FDM is a global business and technology consultancy seeking a Java Developer to work for our client within the Financial Services sector. This is initially a 6-12 month contract with the potential to extend and will be a hybrid role that will be based in Glasgow. The role combines hands-on Java development with application engineering and support, working across enterprise applications and Identity & Access Management (IAM) technologies. We are open to candidates with relevant co…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227954?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=AC9FB1987D21BE079A56CF8C2BFEE311B1E70BDD",
+      "featured": false,
+      "date": "2026-12-09T15:58:50Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227932",
+      "title": "Cloud Automation Engineer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£61k – £61k",
+      "tags": [
+        "Azure"
+      ],
+      "description": "About The Role FDM is a global business and technology consultancy seeking a Cloud Automation Engineer to work for our client within the Financial Services sector. This is initially a 12 month contract with the potential to extend and will be a hybrid role (3 days in office) that will be based in Edinburgh or Bristol. We’re looking for an experienced Cloud Automation Engineer to help design and build the Azure infrastructure underpinning a growing portfolio of technology and AI initiatives. You…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227932?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=F58921F5CE2DE9560820CB7449EC45FE87716B66",
+      "featured": false,
+      "date": "2026-12-09T15:58:46Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227918",
+      "title": "AI-Enabled Engineer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "Hybrid",
+      "salary": "£50k – £50k",
+      "tags": [],
+      "description": "About The Role FDM is a global business and technology consultancy seeking AI Enabled Engineers to work for our client within the Financial Services sector. This is initially a 12 month contract with the potential to extend and will be a hybrid role that will be based in Edinburgh. Our client is looking for engineers who already have a strong foundation in software development and are keen to explore how technologies such as GitHub Copilot, Large Language Models (LLMs) and other AI-assisted eng…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227918?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=E638CB44D9FD60C1FE51C99731DB7515CB5056A7",
+      "featured": false,
+      "date": "2026-12-09T15:58:43Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5996227915",
+      "title": "Full Stack & AI Engineer",
+      "company": "FDM Group",
+      "logo": "FG",
+      "city": "Edinburgh",
+      "category": "Data & AI",
+      "type": "Hybrid",
+      "salary": "£60k – £60k",
+      "tags": [
+        "Node.js"
+      ],
+      "description": "About The Role FDM is a global business and technology consultancy seeking a Full-Stack Engineer (PPM Tool Development) to work for our client within the Financial Services sector. This is initially a 6-12 month contract with the potential to extend and will be a hybrid role that will be based in Edinburgh. Were looking for a versatile engineer to take on development of a project and portfolio management (PPM) tool thats currently being built. Youll work across the full stack, from Node.js APIs…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996227915?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=6C9DDA2AFE05F54AED7C3CE7DFA8C6D95D067324",
+      "featured": false,
+      "date": "2026-12-09T15:58:43Z",
       "source": "adzuna"
     },
     {
@@ -2431,7 +2701,7 @@
       "description": "Head of AI - 12 to 24 month fixed-term Aberdeen | Hybrid Working (8 days per month from home) £75,000 - £90,000 10% Pension, Private Healthcare, Dentalcare An excellent opportunity for an experienced manager, focussed on AI Development to take the lead in shaping and delivering an organisation's AI strategy. The organisation is already six months into its AI journey, supported by an external AI consultant who has helped establish the foundations for wider adoption. There has been excellent take…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5996224161?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5996224161?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=210E65DB62CCB49B70301A78E424A32E3B1690AC",
       "featured": false,
       "date": "2026-12-09T15:54:25Z",
       "source": "adzuna"
@@ -2513,9 +2783,29 @@
       "description": "Our client is a leading global investment bank. JOB DESCRIPTION Ready to shape how millions of secure digital interactions reach our clients? Join us to build a foundational platform that replaces fragmented systems with one consistent, resilient approach. You'll grow your technical depth in high-scale networking, identity, and cloud-native engineering. You'll also work with engineers and partners across the firm. Your work will help us enter new markets faster and keep our clients' data safe. …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5995797812?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5995797812?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=1429B8CC89A1521B3784AF03273D22D1E5425CCD",
       "featured": false,
       "date": "2026-12-09T10:10:39Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5995797801",
+      "title": "AI Engineer",
+      "company": "Hackajob Ltd",
+      "logo": "HL",
+      "city": "Glasgow",
+      "category": "Data & AI",
+      "type": "On-site",
+      "salary": "£68k – £68k",
+      "tags": [
+        "Scala"
+      ],
+      "description": "Our client is a leading British bank. We are seeking a skilled AI Engineer at our client to develop and implement machine learning and AI solutions that strengthen our ability to detect financial crime, prevent fraud, and safeguard our customers. Working closely with data scientists, engineers, and senior technical colleagues, you will contribute to scalable ML pipelines, agentic AI systems, production-grade model code, and robust monitoring solutions. You will support delivery across the AI/ML…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5995797801?se=XAcvYfkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=CDF5DF0A846ADB66725A498772A2C9BB7FA77EB6",
+      "featured": false,
+      "date": "2026-12-09T10:10:38Z",
       "source": "adzuna"
     },
     {
@@ -2551,7 +2841,7 @@
       "description": "Our client is a leading global investment bank. Based in Glasgow, this Lead Product Manager role shapes an architecture planning platform, for our client, a leading global investment bank. The platform helps the asset and wealth management business plan and execute change. It is used across multiple lines of business. This is a senior role with a high degree of autonomy. You will own a significant platform capability and act as the team's front door on anything related to architecture. The role…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5995643398?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5995643398?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=28C201349C4F9C7E034BFD41F1C6B43DD1F6B5AC",
       "featured": false,
       "date": "2026-12-09T06:48:54Z",
       "source": "adzuna"
@@ -2650,7 +2940,7 @@
       "description": "Our client is a leading global investment bank. JOB DESCRIPTION Shape the cloud foundation that thousands of engineers across the firm depend on. This is your opportunity to work at the base layer of one of the world's most complex cloud estates — solving problems that matter at scale, across AWS, Azure, and Google Cloud. You will join a team that has been building this foundation for over a decade, and you will help define what comes next. We are growing substantially and hiring senior enginee…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5992068898?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5992068898?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=710EE3F90AEB31051CA4E93AF02A256AE4A3A5CA",
       "featured": false,
       "date": "2026-12-06T06:41:28Z",
       "source": "adzuna"
@@ -2670,7 +2960,7 @@
       "description": "Description If you are a software engineering leader ready to take the reins and drive impact, we’ve got an opportunity just for you. As a Director of Software Engineering at JPMorganChase within Enterprise Technology, you lead a technical area and drive impact within teams, technologies, and projects across departments. Utilize your in-depth knowledge of software, applications, technical processes, and product management to drive multiple complex projects and initiatives, while serving as a pr…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5990942101?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=A88ED2B76752B2D4A7E52F770523DF3249317780",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5990942101?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=A88ED2B76752B2D4A7E52F770523DF3249317780",
       "featured": false,
       "date": "2026-12-05T10:24:33Z",
       "source": "adzuna"
@@ -2688,7 +2978,7 @@
       "description": "Description Ready to shape how millions of secure digital interactions reach our clients? Join us to build a foundational platform that replaces fragmented systems with one consistent, resilient approach. You'll grow your technical depth in high-scale networking, identity, and cloud-native engineering. You'll also work with engineers and partners across the firm. Your work will help us enter new markets faster and keep our clients' data safe. As a Lead Software Engineer at JPMorganChase within …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989420090?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=53B41088A31952B879A037D17737490B32F5B2B3",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989420090?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=53B41088A31952B879A037D17737490B32F5B2B3",
       "featured": false,
       "date": "2026-12-04T10:24:28Z",
       "source": "adzuna"
@@ -2760,7 +3050,7 @@
       "description": "Description Our team built the Architecture Workbench to help Asset and Wealth Management plan, anticipate and help execute change to better align to our target state operating model. We’ve deployed it across multiple lines of business as our business and technology continue to evolve rapidly. We put people first and value collaboration, curiosity and commitment to getting things right first time. As a Lead Product Manager - VP of the Architecture Workbench, you’ll take ownership of a significa…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989410299?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=B66A5D276F9BFF6BCD68A4FD5E60474BAB2F5221",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989410299?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B66A5D276F9BFF6BCD68A4FD5E60474BAB2F5221",
       "featured": false,
       "date": "2026-12-04T10:10:03Z",
       "source": "adzuna"
@@ -2805,24 +3095,6 @@
       "source": "adzuna"
     },
     {
-      "id": "5989375746",
-      "title": "Software Developer Placement Programme – No experience needed",
-      "company": "IT Online Learning",
-      "logo": "IO",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£65k – £65k",
-      "tags": [],
-      "description": "Software Developer Placement Programme – No experience needed From £27,000 to £65,000 per annum Trainee Software Developer – £27,000–£65,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in Software Development? We are offering a structured pathway into Software Development, designed to help you ent…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5989375746?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-12-04T09:50:44Z",
-      "source": "adzuna"
-    },
-    {
       "id": "5989375743",
       "title": "Software Developer Placement Programme – No experience needed",
       "company": "IT Online Learning",
@@ -2835,27 +3107,27 @@
       "description": "Software Developer Placement Programme – No experience needed From £27,000 to £65,000 per annum Trainee Software Developer – £27,000–£65,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in Software Development? We are offering a structured pathway into Software Development, designed to help you ent…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5989375743?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989375743?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=A50A4C636BD9B8E0BABECF223CB606680F05063B",
       "featured": false,
       "date": "2026-12-04T09:50:44Z",
       "source": "adzuna"
     },
     {
-      "id": "5989375194",
-      "title": "AI Engineer Placement Programme – No Experience Needed",
+      "id": "5989375746",
+      "title": "Software Developer Placement Programme – No experience needed",
       "company": "IT Online Learning",
       "logo": "IO",
-      "city": "Glasgow",
-      "category": "Data & AI",
+      "city": "Edinburgh",
+      "category": "Engineering",
       "type": "On-site",
-      "salary": "£75k – £75k",
+      "salary": "£65k – £65k",
       "tags": [],
-      "description": "AI Engineer Placement Programme – no experience needed From £45,000 to £75,000 per annum AI Trainee Engineer – £45,000–£75,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in AI Engineering? We are offering a structured pathway into AI Engineering, designed to help you enter one of the fastest-grow…",
+      "description": "Software Developer Placement Programme – No experience needed From £27,000 to £65,000 per annum Trainee Software Developer – £27,000–£65,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in Software Development? We are offering a structured pathway into Software Development, designed to help you ent…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5989375194?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989375746?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=1993E5ADDFA3197F932179F79953D2259AE6EABD",
       "featured": false,
-      "date": "2026-12-04T09:48:56Z",
+      "date": "2026-12-04T09:50:44Z",
       "source": "adzuna"
     },
     {
@@ -2871,7 +3143,25 @@
       "description": "AI Engineer Placement Programme – no experience needed From £45,000 to £75,000 per annum AI Trainee Engineer – £45,000–£75,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in AI Engineering? We are offering a structured pathway into AI Engineering, designed to help you enter one of the fastest-grow…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5989375188?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989375188?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=2DFB7082DB05541DE1951F5DA111E3802B11D46E",
+      "featured": false,
+      "date": "2026-12-04T09:48:56Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5989375194",
+      "title": "AI Engineer Placement Programme – No Experience Needed",
+      "company": "IT Online Learning",
+      "logo": "IO",
+      "city": "Glasgow",
+      "category": "Data & AI",
+      "type": "On-site",
+      "salary": "£75k – £75k",
+      "tags": [],
+      "description": "AI Engineer Placement Programme – no experience needed From £45,000 to £75,000 per annum AI Trainee Engineer – £45,000–£75,000 – Job Programme This is a self-funded programme that leads to employment, fees apply. Job Guarantee Complete the programme and get a job, or get your course fees back. Location: UK Wide (Remote Opportunities Available) Looking to start a career in AI Engineering? We are offering a structured pathway into AI Engineering, designed to help you enter one of the fastest-grow…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989375194?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=88ED12CD4A364678710BCE349B6C8D649C737399",
       "featured": false,
       "date": "2026-12-04T09:48:56Z",
       "source": "adzuna"
@@ -2889,9 +3179,29 @@
       "description": "Systems Engineer - Aberdeen We're working with a well-established, global technology business to recruit a Systems Engineer for its Aberdeen-based team. The company builds advanced positioning products and services that support offshore and marine operations worldwide, combining specialist hardware with sophisticated software. This is a chance to join a technically strong, collaborative engineering function where your work turns customer needs into real products used in demanding environments. …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5989173133?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5989173133?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=086284F60154A7363DA0E540F08239017CE6F591",
       "featured": false,
       "date": "2026-12-04T06:32:59Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5988719735",
+      "title": "IT Product Owner",
+      "company": "Head Resourcing",
+      "logo": "HR",
+      "city": "Scotland",
+      "category": "Product",
+      "type": "Hybrid",
+      "salary": "£70k – £80k",
+      "tags": [
+        "Go"
+      ],
+      "description": "IT Product Owner Inverclyde area - hybrid Up to £80k  exceptional benefits Head Resourcing is delighted to be working with a major transport operator as they look to hire an experienced IT Product Owner to lead the sourcing, development, and optimisation of digital and technology solutions across their organisation. Our client is the largest operator in their industry in the UK and offer vital transport links throughout the UK. What you'll be doing: Own the IT product vision, roadmap, and ongoi…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988719735?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=CB473717DBD788E55AB13E4695C13E6E2658545D",
+      "featured": false,
+      "date": "2026-12-03T23:36:34Z",
       "source": "adzuna"
     },
     {
@@ -2909,7 +3219,7 @@
       "description": "Software / Control Systems Engineer – Contract Location: Aberdeen Job Type: Contract Rate: Negotiable, depending on experience Start Date: ASAP KBM Resourcing are currently working with an established engineering company who have an immediate requirement for an experienced Software / Control Systems Engineer to support their ongoing projects. This is an excellent opportunity for an engineer with a strong background in industrial control systems who enjoys remaining hands-on with software design…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5988351113?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988351113?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=52E374F252DBE67A42365B0E0ED025BF0853D3C7",
       "featured": false,
       "date": "2026-12-03T17:46:40Z",
       "source": "adzuna"
@@ -2929,7 +3239,7 @@
       "description": "Embedded Software Engineer – Edinburgh We are looking for an Embedded Software Engineer to join an established engineering team developing specialist software-enabled test and measurement products used within the telecommunications and networking industries. This is an opportunity to work on complex embedded systems, contributing to the development of new features and the ongoing improvement of existing products. You will work closely with engineers across software, hardware and FPGA teams, hel…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5988108924?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988108924?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=6BAE5496750CEC7D36117FC63395E2BAAACA68DA",
       "featured": false,
       "date": "2026-12-03T13:54:14Z",
       "source": "adzuna"
@@ -2947,7 +3257,7 @@
       "description": "Senior Software Engineer – C#/.NET - Edinburgh Are you an experienced Software Engineer looking for your next step into a more senior technical role? This is an excellent opportunity to join an established engineering business developing innovative software-enabled technology products. We're looking for a Senior Software Engineer with strong C#/.NET experience to play a key role in developing application software for a flagship product. You'll be involved throughout the full software developmen…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5988108911?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5988108911?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=F1E9132D7594FA755D72E1913B2DC3D181D43C35",
       "featured": false,
       "date": "2026-12-03T13:54:13Z",
       "source": "adzuna"
@@ -3021,7 +3331,7 @@
       "description": "Senior Software Engineer Linlithgow - (Hybrid -2 days per week onsite, Tuesdays & Thursdays) Very Competitive Salary  32 Days Holiday  Bonus  Share Incentive Plan  Healthcare Scheme  Income Protection  Life Assurance  Flexible Working Hours  5% Pension Are you a Software Engineer with strong C#/.NET expertise looking to take ownership of complex product development projects while progressing towards Principal Engineer level within a technically advanced engineering environment? This is an excel…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5986653241?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5986653241?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=19BA5E3C095270890DE374327EBA72C2B2512EC7",
       "featured": false,
       "date": "2026-12-02T19:36:46Z",
       "source": "adzuna"
@@ -3042,7 +3352,7 @@
       "description": "Embedded Software Engineer Linlithgow - Hybrid Very Competitive Salary  32 Days Holiday  Bonus  Share Incentive Plan  Healthcare Scheme  Income Protection  Life Assurance  Flexible Working Hours  5% Pension Are you an Embedded Software Engineer with good C++ and Embedded Linux experience looking to join a highly skilled engineering team where you'll work on technically complex products, collaborate across multiple disciplines, and play a key role in developing industry-leading technology soluti…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5986653137?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5986653137?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=9A890A37648B8438CA6FF6ADD5CB3E27D7C42038",
       "featured": false,
       "date": "2026-12-02T19:35:42Z",
       "source": "adzuna"
@@ -3078,7 +3388,7 @@
       "description": "Junior / Trainee AI Data Engineer Salary £30,000 - £60,000 *This is a self-funded career programme with a guaranteed job on completion or 100% of your course fees back* Get Certified, Get Noticed, Get Hired (No Experience Needed) Every AI tool, dashboard, and business decision relies on data, and employers are struggling to find enough qualified professionals. Experienced AI Data Engineers earn upwards of £58,000, and demand is growing as AI spreads across every sector. Newto Training's AI Data…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5986419810?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5986419810?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=069C56FA09644514A01BFBAAFA58CFFE28CBED59",
       "featured": false,
       "date": "2026-12-02T15:36:20Z",
       "source": "adzuna"
@@ -3098,7 +3408,7 @@
       "description": "Senior Software Engineer Glasgow Area / Central Belt up to c.£85,000  great benefits Be a part of something special. Push yourself, be proud of what you do and who you work with. We're working with one of the UK's fastest-growing businesses to recruit a Senior / Staff Software Engineer at a particularly exciting time in its growth. Together, the team has anchored one of the most fantastic, can-do cultures I have encountered, having gone through an immense journey of growth together. The positiv…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5984671602?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5984671602?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=4158E2FE0BCFB8B852639E3910AD8C9FD0D3256C",
       "featured": false,
       "date": "2026-12-01T13:12:15Z",
       "source": "adzuna"
@@ -3118,7 +3428,7 @@
       "description": "A Power Platform Developer is required for a leading global organisation based in Glasgow . You'll be joining a new AI-focused team working with some really interesting and modern technologies. You'll be joining a high-performing, Glasgow-based team , with a real mix of work. This includes developing new applications, improving existing systems and supporting solutions already being used across the organisation's global footprint. A big focus for the role is Microsoft Power Platform , including…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5984533130?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5984533130?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=66711CE225267FACBFA2DDC58E7990A420A9C2B9",
       "featured": false,
       "date": "2026-12-01T12:02:56Z",
       "source": "adzuna"
@@ -3154,7 +3464,7 @@
       "description": "Senior Data Analyst (D&D UK) This is a great time to join Jacobs Digital and Data as we continue to help clients solve some of the world's most complex challenges through data, analytics, and AI. Working across critical programmes and advisory engagements, you'll play a key role in turning complex and often incomplete data into evidence that drives confident decision-making. This is an opportunity to work on high-profile projects spanning infrastructure, public services, and economic transforma…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5983279572?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5983279572?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=3F813E5274186E8BCEF2C319EB791DFC2D60DE5F",
       "featured": false,
       "date": "2026-11-30T10:43:30Z",
       "source": "adzuna"
@@ -3214,7 +3524,7 @@
       "description": "Description Motability Operations are currently recruiting for a Principal Data Governance Engineer to join our team in Edinburgh on a full-time, permanent basis. Reporting to the Data Governance Manager, the Principal Data Governance Engineer is the technical authority for all Data Governance capabilities , you will be responsible for and contribut e to the design and implementation of the technical strategy, engineering standards and support the roadmap which underpin s the organisation's Dat…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5981364746?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5981364746?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=C133B7BB0D1834AB3B67C7721E491058E4A5F1DA",
       "featured": false,
       "date": "2026-11-28T05:58:38Z",
       "source": "adzuna"
@@ -3235,27 +3545,6 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5980857603?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-11-27T14:59:58Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5979390615",
-      "title": "AI Security Engineer – Identity",
-      "company": "FNZ",
-      "logo": "FN",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£62k – £62k",
-      "tags": [
-        "Go",
-        "Rust"
-      ],
-      "description": "AI Security Engineer – Identity Engineering trust for the next generation of AI We are building the security foundations for a rapidly evolving global environment where cloud platforms, AI applications and AI agents are becoming an increasingly important part of how technology is engineered and operated. We are looking for an AI Security Engineer specialising in Identity to join our Cyber Engineering and Security Architecture team. This is a critical hands-on engineering role, not governance po…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5979390615?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-11-26T09:56:13Z",
       "source": "adzuna"
     },
     {
@@ -3411,7 +3700,7 @@
       "description": "Our client is a global professional services and technology consultancy. Data & AI Engineer Location: Glasgow Salary: Competitive Salary  Package (dependent on experience) Career level: Our client will hire at Specialist/Consultant level Our client is a leading global professional services company, providing a broad range of services in strategy and consulting, interactive, technology and operations, with digital capabilities across all of these services. With our thought leadership and culture…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5978264806?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5978264806?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=340EE9E086D97D1AB3509374C8E66639F8FE8BED",
       "featured": false,
       "date": "2026-11-25T11:47:43Z",
       "source": "adzuna"
@@ -3447,7 +3736,7 @@
       "description": "Our client is a leading global investment bank. JOB DESCRIPTION We are seeking a Lead Software Engineer to join a small, specialist team responsible for creating horizontal capabilities, including reusable APIs, libraries, reference architectures, and practical enablement that accelerates delivery across key products and platforms. T As a Lead Software Engineer at our client within Infrastructure Platforms Applied Artificial Intelligence and Machine Learning (AI/ML), you will join a small, spec…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5977893406?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5977893406?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=6F4C7EC7F7E9F600E3CF1525A887F7FA1B616C48",
       "featured": false,
       "date": "2026-11-25T05:53:35Z",
       "source": "adzuna"
@@ -3467,9 +3756,30 @@
       "description": "Job Title: Embedded Software Engineer Location: Edinburgh (Hybrid) Salary: Up to £55k (DOE) We’re looking for a talented and motivated Embedded Software Engineer to join a multi-disciplinary engineering team. This is an exciting opportunity to design, implement, and test embedded software across a range of microcontrollers, microprocessors, and Linux-based systems, contributing to innovative products and solutions. About the Role Design, develop, test, and maintain embedded software using C/C++…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5976356334?utm_medium=api&utm_source=3e8468e0",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5976356334?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=D619D1E3874E61091168AA4969DFB93860B3065D",
       "featured": false,
       "date": "2026-11-23T18:46:54Z",
+      "source": "adzuna"
+    },
+    {
+      "id": "5974910280",
+      "title": "Java Engineer – Artifact & Container Platform",
+      "company": "Barclays",
+      "logo": "BA",
+      "city": "Glasgow",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£65k – £65k",
+      "tags": [
+        "Java",
+        "Scala"
+      ],
+      "description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5974910280?se=ouPyYfkF8hGtebFzYr6oPg&utm_medium=api&utm_source=3e8468e0&v=E7C281EB19EAD5EC0A937A78F38D597E59BFABDE",
+      "featured": false,
+      "date": "2026-11-22T10:04:30Z",
       "source": "adzuna"
     },
     {
@@ -3629,7 +3939,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within the Corporate Technology, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5971450422?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=5569678C5CE4BC494080176BE13CE3C4D11C7D27",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5971450422?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5569678C5CE4BC494080176BE13CE3C4D11C7D27",
       "featured": false,
       "date": "2026-11-19T09:50:28Z",
       "source": "adzuna"
@@ -3769,7 +4079,7 @@
       "description": "Description At JPMorganChase, we recognize that rewarding careers do not always follow a conventional path. We value the diversity, fresh perspective and wealth of experience that returning professionals can bring. The ReEntry program offers experienced professionals, who are currently on an extended career break of at least two years, the support and resources needed to relaunch their careers. The program spans over 30 locations worldwide. The ReEntry Program is a 15-week fellowship program, b…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968884127?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=39487B473362C4FAF75DB173518B36BC96AC0F62",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968884127?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=39487B473362C4FAF75DB173518B36BC96AC0F62",
       "featured": false,
       "date": "2026-11-17T10:07:08Z",
       "source": "adzuna"
@@ -3787,7 +4097,7 @@
       "description": "Description Are you a strategic thinker passionate about driving solutions through end-to-end product leadership? You have found the right team. J.P. Morgan Private Bank is a global wealth management leader that delivers the highest quality advice, service, capabilities and products to ultra-high-net-worth (UHNW) individuals and families around the world. We deliver highly customised and comprehensive solutions to help clients with the many complexities they face by leveraging the commercial an…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968881012?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=D9C245B6966F9EA49E49CCACF5987B5B9634EBE2",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5968881012?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=D9C245B6966F9EA49E49CCACF5987B5B9634EBE2",
       "featured": false,
       "date": "2026-11-17T10:00:34Z",
       "source": "adzuna"
@@ -3863,7 +4173,7 @@
       "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5965595283?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=3197E333D2A6D062EDC9364D2BE7DAB350DC06BF",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5965595283?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=3197E333D2A6D062EDC9364D2BE7DAB350DC06BF",
       "featured": false,
       "date": "2026-11-14T10:03:18Z",
       "source": "adzuna"
@@ -3889,26 +4199,6 @@
       "source": "adzuna"
     },
     {
-      "id": "5964740252",
-      "title": "M365 Engineer",
-      "company": "Sword Group",
-      "logo": "SG",
-      "city": "Aberdeen",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£54k – £54k",
-      "tags": [
-        "Rust"
-      ],
-      "description": "Sword is the trusted technology partner to enterprise and critical national infrastructure organisations, where resilience and security matter most. You’ll play a part in modernising legacy systems, securing day-to-day operations and helping organisations adopt new technology with confidence, so they can reduce risk and operate safely. From engineering, cyber security, OT and digital platforms to consultancy, commercial and operations, there’s a place for your expertise at Sword, collaborating …",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5964740252?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-11-13T16:02:54Z",
-      "source": "adzuna"
-    },
-    {
       "id": "5964321074",
       "title": "Lead SRE- Azure & GCP",
       "company": "JPMorganChase",
@@ -3925,27 +4215,9 @@
       "description": "Description We have a Lead Site Reliability Engineer (SRE) opportunity within our Google Cloud Site Reliability Engineering team. As a Lead Site Reliability Engineer at JPMorgan Chase within the Infrastructure Platform - Cloud Foundational Services SRE organization, you will join our Google Cloud Site Reliability Engineering team operating within a global follow-the-sun support model. Job Responsibilities: Lead and Implement SRE frameworks to support global google cloud environments and ensure …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5964321074?se=LJJYsCsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=10C9116FE40989A6919BF88AF3B42E37274B0521",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5964321074?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=10C9116FE40989A6919BF88AF3B42E37274B0521",
       "featured": false,
       "date": "2026-11-13T09:47:19Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5962883587",
-      "title": "Portfolio Data Analyst Intern - Summer 2027",
-      "company": "Addepar",
-      "logo": "AD",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£35k – £35k",
-      "tags": [],
-      "description": "Who We Are Addepar is a global data and AI platform empowering investment professionals to turn complex financial information into actionable intelligence. Addepar unifies portfolio, market and client data in a total portfolio view and delivers AI-powered insights within investment and client workflows. More than 1,500 firms in 60 countries use Addepar to manage and advise on nearly $10 trillion in assets. Its open platform integrates with 650 software, data and consulting partners to power end…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5962883587?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-11-12T09:52:30Z",
       "source": "adzuna"
     },
     {
@@ -4013,6 +4285,24 @@
       "source": "adzuna"
     },
     {
+      "id": "5961549572",
+      "title": "Associate, AI Native Engineer",
+      "company": "BlackRock",
+      "logo": "BL",
+      "city": "Edinburgh",
+      "category": "Engineering",
+      "type": "On-site",
+      "salary": "£93k – £93k",
+      "tags": [],
+      "description": "The Enterprise Resilience team manages BlackRocks business resilience programs, helping the company prepare for disruptions and disasters. Within Enterprise Resilience, a small technical group develops applications and services used by the team. Your role and impact We are looking for a full-stack, AI-native software engineer to join our group. This role will be based in our Edinburgh office and managed remotely from San Francisco. The successful candidate will bring strong curiosity, excellent…",
+      "requirements": [],
+      "perks": [],
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5961549572?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=429C56D25969F2D4660FFF0692A5CF813D6EBA7B",
+      "featured": false,
+      "date": "2026-11-11T11:23:13Z",
+      "source": "adzuna"
+    },
+    {
       "id": "5961447570",
       "title": "Experience Research Vice President",
       "company": "JPMorganChase",
@@ -4027,7 +4317,7 @@
       "description": "Description As an Experience Research Vice President within an ambitious program that brings a voice of the internal users to transform our Infrastructure Platforms tooling and processes, you will join and help lead this transformation. Proactively identify areas where research would be valuable and guide teams to create appropriate studies or research approaches. Work with teams to execute a range of different types of research studies, as needed to meet project goals. Create and maintain test…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5961447570?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=8159097D20A512E6AFF33E12DB798285EA2C68A4",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5961447570?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=8159097D20A512E6AFF33E12DB798285EA2C68A4",
       "featured": false,
       "date": "2026-11-11T09:41:19Z",
       "source": "adzuna"
@@ -4069,7 +4359,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within the Asset & Wealth Management team, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions i…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5957978326?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=7DBFE48C2F1F63F8455DBD7A83A6B2F22619DF38",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5957978326?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=7DBFE48C2F1F63F8455DBD7A83A6B2F22619DF38",
       "featured": false,
       "date": "2026-11-08T10:03:04Z",
       "source": "adzuna"
@@ -4165,7 +4455,7 @@
       "description": "Description Join a market-leading Margin & Collateral Services team within the CIB (Commercial & Investment Bank) and build modern, cloud-ready platforms that power critical post‑trade and collateral workflows. We’re looking for a high-impact, deeply hands-on, and delivery-focused Java engineer with 8 years of experience who thrives in complex domains, loves turning ambiguity into elegant solutions, and enjoys partnering with stakeholders to drive meaningful business outcomes. You’ll work in an…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5955437656?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=F58EDB40FC7FF384F32D49F2C6267B967F65AC2B",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5955437656?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=F58EDB40FC7FF384F32D49F2C6267B967F65AC2B",
       "featured": false,
       "date": "2026-11-06T08:48:39Z",
       "source": "adzuna"
@@ -4188,7 +4478,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Data Scientist within Corporate Sector in Governance and Controls Technology (GCT), you will design and deliver trusted, market-leading products in a secure, stable, and scalable way. You will work across multiple technical areas and business functions, partnering with your team to deliver solutions that matter to our customers and the firm. You help stre…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5954038017?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=FB546B1A1436ACC0F410A0043BA3645652E3B5DE",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5954038017?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=FB546B1A1436ACC0F410A0043BA3645652E3B5DE",
       "featured": false,
       "date": "2026-11-05T08:40:06Z",
       "source": "adzuna"
@@ -4209,7 +4499,7 @@
       "description": "Description Build what powers better decisions at scale. In this role, you’ll lead multiple engineering teams delivering modern data engineering and business intelligence capabilities that enable critical finance outcomes. You’ll create an environment where engineers do their best work—shipping reliably, raising quality, and learning continuously. You’ll also help scale responsible, enterprise-authorized AI-assisted engineering practices to unlock productivity while protecting security and data…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5954024102?se=cICkrysF8hGg1qx9S6SLtA&utm_medium=api&utm_source=3e8468e0&v=75CCF9827F793DFD0D8CB7AC9281876CB9B6CAB8",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5954024102?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=75CCF9827F793DFD0D8CB7AC9281876CB9B6CAB8",
       "featured": false,
       "date": "2026-11-05T08:31:02Z",
       "source": "adzuna"
@@ -4289,7 +4579,7 @@
       "description": "Description If you are a software engineering leader ready to take the reins and drive impact, we’ve got an opportunity just for you. As a Director of Software Engineering at JPMorganChase within Wholesale Credit Risk Technology, you lead a technical area and drive impact within teams, technologies, and projects across departments. Utilize your in-depth knowledge of software, applications, technical processes, and product management to drive multiple complex projects and initiatives, while serv…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5952792878?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=34CC2850182AF6148F21971FB64A2F2652443519",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5952792878?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=34CC2850182AF6148F21971FB64A2F2652443519",
       "featured": false,
       "date": "2026-11-04T08:23:03Z",
       "source": "adzuna"
@@ -4309,7 +4599,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. At JPMorganChase, we build technology that matters — solutions that empower our risk managers, protect the firm, and shape the future of financial services. Joining our Market Risk Technology team means working at the intersection of engineering excellence and real-world financial impact, where your contributions are visible, valued, and meaningful. Here, you'll grow alo…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5951522491?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=84DA99E216CB25368498EE22DF8D660E970C55F1",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5951522491?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=84DA99E216CB25368498EE22DF8D660E970C55F1",
       "featured": false,
       "date": "2026-11-03T08:22:41Z",
       "source": "adzuna"
@@ -4329,27 +4619,9 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. At JPMorganChase, we build technology that matters — solutions that empower our risk managers, protect the firm, and shape the future of financial services. Joining our Market Risk Technology team means working at the intersection of engineering excellence and real-world financial impact, where your contributions are visible, valued, and meaningful. Here, you'll grow alo…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5951522010?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=DAAE18C795459DA23525E09E2A69E9AA9E23795C",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5951522010?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=DAAE18C795459DA23525E09E2A69E9AA9E23795C",
       "featured": false,
       "date": "2026-11-03T08:19:40Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5948865574",
-      "title": "Data Analyst",
-      "company": "BX",
-      "logo": "BX",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£43k – £43k",
-      "tags": [],
-      "description": "Job Description Purpose of the role To build and maintain the systems that collect, store, process, and analyse data, such as data pipelines, data warehouses and data lakes to ensure that all data is accurate, accessible, and secure. Accountabilities Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocit…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5948865574?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-11-01T08:25:17Z",
       "source": "adzuna"
     },
     {
@@ -4444,7 +4716,7 @@
       "description": "Role profile Build the platforms that help shape how AI-assisted applications are evaluated across our organisation. We're looking for a Lead Software Engineer to design and develop scalable software solutions that enable the testing, evaluation, and continuous improvement of AI-powered products. Working at the intersection of software engineering, data science, and AI, you'll help create the technical foundations that support reliable, data-driven decision making across the organisation. Role …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937907218?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=ABDABDBC92853FA1547AA8BD202465D901E5A17A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937907218?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=ABDABDBC92853FA1547AA8BD202465D901E5A17A",
       "featured": false,
       "date": "2026-10-22T13:02:29Z",
       "source": "adzuna"
@@ -4466,7 +4738,7 @@
       "description": "Description GB Intelligence is redefining how Global Banking operates—bringing AI-driven insights and workflow automation into the core of deal origination, market and sector intelligence, and client coverage. This is a rare opportunity to build production-grade AI capabilities that directly shape how bankers work, at the scale and complexity that only JPMorganChase can offer. You'll grow alongside a team of engineers who are passionate about turning cutting-edge technology into trusted, real-w…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937654331?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=9797803BA59F1131C6083FDE758D053F860F7E64",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937654331?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=9797803BA59F1131C6083FDE758D053F860F7E64",
       "featured": false,
       "date": "2026-10-22T10:02:46Z",
       "source": "adzuna"
@@ -4488,7 +4760,7 @@
       "description": "Description Build technology that operates at global scale and directly improves the performance and resiliency of critical systems. At JPMorganChase, you’ll join an agile team where your ideas and engineering skills help deliver trusted, market-leading products. You’ll collaborate with talented peers, solve complex problems, and contribute to solutions that support key business objectives. You’ll be supported in growing your technical depth and expanding your impact across modern platforms and…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937612233?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=8CF1022CD64537C318EEEE5985C073EED3EB3ABD",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5937612233?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=8CF1022CD64537C318EEEE5985C073EED3EB3ABD",
       "featured": false,
       "date": "2026-10-22T09:40:16Z",
       "source": "adzuna"
@@ -4508,7 +4780,7 @@
       "description": "Description The Applied Artificial Intelligence and Machine Learning (Applied AI/ML) team within Infrastructure Platforms is transforming how the firm delivers strategic infrastructure platforms-based solutions—both by applying AI/ML within engineering workflows and by building scalable AI hosting platforms and capabilities for enterprise use. As an Applied ML and Generative Lead within J.P.Morgan, you will operate as a hands-on engineering leader responsible for designing, building, and runnin…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5936476975?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=14423839CF8B3D466876DCE164DB82C2156104B2",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5936476975?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=14423839CF8B3D466876DCE164DB82C2156104B2",
       "featured": false,
       "date": "2026-10-21T09:37:25Z",
       "source": "adzuna"
@@ -4532,26 +4804,6 @@
       "source": "adzuna"
     },
     {
-      "id": "5935306596",
-      "title": "Senior Document Controller",
-      "company": "Sword Group",
-      "logo": "SG",
-      "city": "Aberdeen",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£50k – £50k",
-      "tags": [
-        "Go"
-      ],
-      "description": "Sword is a leading provider of business technology solutions within the Energy, Public and Finance Sectors, driving transformational change within our clients. We use proven technology, specialist teams and domain expertise to build solid technical foundations across platforms, data, and business applications. We have a passion for using technology to solve business problems, working in partnership with our clients to help in achieving their goals. About the role: As a Senior Document Controlle…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5935306596?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-10-20T11:31:37Z",
-      "source": "adzuna"
-    },
-    {
       "id": "5933082478",
       "title": "Lead Platform Engineer - Cloud Foundry & Kubernetes",
       "company": "JPMorganChase",
@@ -4566,7 +4818,7 @@
       "description": "Description Build the platforms that thousands of developers rely on to ship software with speed and confidence. You’ll join a core engineering team that operates one of the world’s largest Cloud Foundry environments and automates everything we can. If you enjoy owning complex initiatives end-to-end, reducing toil through infrastructure as code, and keeping critical platforms secure and resilient, this role is for you. You’ll have the opportunity to grow your Kubernetes platform engineering sco…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5933082478?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=3DA22E2B9C4B533377C56BD035F42079A809083A",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5933082478?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=3DA22E2B9C4B533377C56BD035F42079A809083A",
       "featured": false,
       "date": "2026-10-18T09:21:17Z",
       "source": "adzuna"
@@ -4587,7 +4839,7 @@
       "description": "Description As a Senior Backend Software Engineer in the CCOR Technology team, you will design and deliver backend services and APIs that support essential compliance and risk operations. You will partner with Product, Engineering, and other teams to bring scalable solutions from concept to production. You will help define service architecture, elevate engineering standards, and foster a culture of innovation. Your expertise will drive technical decisions and support the adoption of AI-assisted…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5927132138?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=551EDE1CD4AF8392F5E000C1E03C3A7D737F3AB2",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5927132138?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=551EDE1CD4AF8392F5E000C1E03C3A7D737F3AB2",
       "featured": false,
       "date": "2026-10-14T09:26:19Z",
       "source": "adzuna"
@@ -4605,7 +4857,7 @@
       "description": "Description As an Applied AI Lead in our cross-functional team you will use your applied research, engineering and data science expertise to lead AI initiatives in the Corporate Functions. You will collaborate with technology and business partners to source, analyze and integrate diverse data sources; develop & evaluate models; architect, implement & deploy software solutions to public cloud infrastructure benefiting over 200k employees across the firm. You’ll solve business problems by creatin…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5925516361?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=7776F66BB16F40639D6D672F2102B72A4FFBD503",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5925516361?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=7776F66BB16F40639D6D672F2102B72A4FFBD503",
       "featured": false,
       "date": "2026-10-13T09:29:42Z",
       "source": "adzuna"
@@ -4627,7 +4879,7 @@
       "description": "Description The Applied Artificial Intelligence and Machine Learning (Applied AI/ML) team within Infrastructure Platforms is transforming how the firm delivers strategic infrastructure platforms-based solutions—both by applying AI/ML within engineering workflows and by building scalable AI hosting platforms and capabilities for enterprise use. As a Machine Learning Lead Software Engineer at JPMorgan Chase within the Governance & Controls Technology AI/ML team, you serve as a seasoned member of …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5923010317?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=092F383D67934AE3633038DD8CDE5106D5E84075",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5923010317?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=092F383D67934AE3633038DD8CDE5106D5E84075",
       "featured": false,
       "date": "2026-10-11T09:23:27Z",
       "source": "adzuna"
@@ -4669,7 +4921,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within Wholesale Credit Risk, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support of …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5918696373?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=88308D9F476CA5B6D232950EEC1F4C4324DB98E7",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5918696373?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=88308D9F476CA5B6D232950EEC1F4C4324DB98E7",
       "featured": false,
       "date": "2026-10-08T09:30:12Z",
       "source": "adzuna"
@@ -4705,7 +4957,7 @@
       "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5918675519?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=AA7C8E681CE4FE9502DA67163EE2637653F17BA4",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5918675519?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=AA7C8E681CE4FE9502DA67163EE2637653F17BA4",
       "featured": false,
       "date": "2026-10-08T09:22:35Z",
       "source": "adzuna"
@@ -4741,7 +4993,7 @@
       "description": "Description We are seeking a Lead Software Engineer to join a small, specialist team responsible for creating horizontal capabilities, including reusable APIs, libraries, reference architectures, and practical enablement that accelerates delivery across key products and platforms. T As a Lead Software Engineer at JPMorgan Chase within Infrastructure Platforms Applied Artificial Intelligence and Machine Learning (AI/ML), you will join a small, specialist team responsible for creating horizontal …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5916590264?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5F6CEDD10DA94F502F5DFF3B2D6FC247CEE998EC",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5916590264?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=5F6CEDD10DA94F502F5DFF3B2D6FC247CEE998EC",
       "featured": false,
       "date": "2026-10-07T09:24:19Z",
       "source": "adzuna"
@@ -4763,7 +5015,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer at JPMorganChase within the Wealth Management Investments Trading Team, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting critical technology solutions acr…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5911249584?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=2587638B2A9FD601FC4F5892ABE8BC9EC6F8E24D",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5911249584?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=2587638B2A9FD601FC4F5892ABE8BC9EC6F8E24D",
       "featured": false,
       "date": "2026-10-04T09:19:11Z",
       "source": "adzuna"
@@ -4783,7 +5035,7 @@
       "description": "Description We are looking for a curious, impact-driven engineer who thrives at the intersection of data, product, and platform — someone who can turn complex engineering signals into clear, compelling insights that drive decisions at scale. At JPMorganChase, we invest in the tools and talent that make great engineering possible, and this role sits at the heart of that mission. As a Senior Lead Software Engineer at JPMorganChase within the Engineering Efficiency and Analytics team, you will des…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907685850?se=cICkrysF8hGg1qx9S6SLtA&utm_medium=api&utm_source=3e8468e0&v=F99CEC28771697A27C24F0FFCF0EA1DC5271F735",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907685850?se=0HsDXvkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=F99CEC28771697A27C24F0FFCF0EA1DC5271F735",
       "featured": false,
       "date": "2026-10-02T09:30:55Z",
       "source": "adzuna"
@@ -4804,7 +5056,7 @@
       "description": "Description As a Lead Software Engineer – Software Reliability at JPMorgan Chase as a part of our product team, you will design, build, and operate scalable, resilient systems using Python and modern reliability practices. You will apply Site Reliability Engineering (SRE) principles to improve availability, performance, and operational excellence, and you will help establish engineering standards that increase system reliability and security. You will collaborate with engineering and product pa…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907676305?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=1BA1DE36A7D04E47CE183B80E3BB9DB4D4F90195",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907676305?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=1BA1DE36A7D04E47CE183B80E3BB9DB4D4F90195",
       "featured": false,
       "date": "2026-10-02T09:24:44Z",
       "source": "adzuna"
@@ -4822,7 +5074,7 @@
       "description": "Description Ignite your passion for product innovation by leading customer-centric development, inspiring solutions, and shaping the future with your strategic vision and influence. As a Product Director (Executive Director) in Image as a Service – Server OS Configuration Management, you lead innovation through the development of products and features that delight customers. As a leader on the team, you leverage your advanced capabilities to challenge traditional approaches, remove barriers to …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907672296?se=zD4esisF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=A9E43471587D00F98D322DD6D1E727C425F55ABB",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5907672296?se=oprUX_kF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=A9E43471587D00F98D322DD6D1E727C425F55ABB",
       "featured": false,
       "date": "2026-10-02T09:21:58Z",
       "source": "adzuna"
@@ -4947,7 +5199,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Lead Software Engineer - Java/Microservices/React at JPMorganChase within the Corporate Technology team, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting critical technology sol…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5896921152?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=78EF9C4443D239115E429A89BA1F757BC5C1BA00",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5896921152?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=78EF9C4443D239115E429A89BA1F757BC5C1BA00",
       "featured": false,
       "date": "2026-09-24T14:58:33Z",
       "source": "adzuna"
@@ -4968,29 +5220,6 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5895227402?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-09-23T14:42:24Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5890404830",
-      "title": "Senior Java Lead Software Engineer",
-      "company": "JPMorganChase",
-      "logo": "JP",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£64k – £64k",
-      "tags": [
-        "Java",
-        "Rust",
-        "Scala",
-        "Agile"
-      ],
-      "description": "Description Be an integral part of an agile team that's constantly pushing the envelope to enhance, build, and deliver top-notch technology products. As a Senior Lead Software Engineer at JPMorganChase within the Corporate Technology, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. Drive significant business impact through your capabilities and contributions, and apply deep tech…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5890404830?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=18E6A117928C8FDD0E1C0AB2C6CB82A2144EE6B1",
-      "featured": false,
-      "date": "2026-09-19T11:06:50Z",
       "source": "adzuna"
     },
     {
@@ -5027,7 +5256,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. Join a team where your contributions shape the technology that powers one of the world's most trusted financial institutions. Here, you'll collaborate with talented engineers, drive meaningful innovation, and grow your career in an environment that values curiosity, inclusion, and technical excellence. As a Lead Software Engineer at JPMorganChase within the Chief T…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887460517?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=1057EF0B401504E82F6D778C6A3ABF2D605F8B81",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887460517?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=1057EF0B401504E82F6D778C6A3ABF2D605F8B81",
       "featured": false,
       "date": "2026-09-17T10:52:19Z",
       "source": "adzuna"
@@ -5047,7 +5276,7 @@
       "description": "Description Join us to shape the future of payments technology and regulatory reporting. You will have the opportunity to work with cutting-edge cloud platforms and data engineering tools, making a real impact on our business and your career growth. We value your expertise and encourage you to bring your ideas to a team that thrives on innovation and collaboration. At JPMorganChase, you will be part of a culture that supports diversity, inclusion, and continuous learning. Take the next step in …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887457039?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5018839482E0672177860A7F3070F05FBD98A71B",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887457039?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=5018839482E0672177860A7F3070F05FBD98A71B",
       "featured": false,
       "date": "2026-09-17T10:50:08Z",
       "source": "adzuna"
@@ -5069,7 +5298,7 @@
       "description": "Description Shape the cloud foundation that thousands of engineers across the firm depend on. This is your opportunity to work at the base layer of one of the world's most complex cloud estates — solving problems that matter at scale, across AWS, Azure, and Google Cloud. You will join a team that has been building this foundation for over a decade, and you will help define what comes next. We are growing substantially and hiring senior engineers into three areas: extending and launching a repla…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887444010?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=FB24E2D3A2E036DCA7F283632C942535EE6FBD13",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887444010?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=FB24E2D3A2E036DCA7F283632C942535EE6FBD13",
       "featured": false,
       "date": "2026-09-17T10:40:41Z",
       "source": "adzuna"
@@ -5087,7 +5316,7 @@
       "description": "Description As a Lead Software Engineer at JPMorgan Chase within Infrastructure Platforms Applied Artificial Intelligence and Machine Learning (AI/ML), you will join a small, specialist team responsible for creating horizontal capabilities, including reusable APIs, libraries, reference architectures, and practical enablement that accelerates delivery across key products and platforms. We are seeking a Lead Software Engineer to join a small, specialist team responsible for creating horizontal ca…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887442964?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=1D49D9B55F75288AAB1C5ECC3895F5DADEA97524",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5887442964?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=1D49D9B55F75288AAB1C5ECC3895F5DADEA97524",
       "featured": false,
       "date": "2026-09-17T10:39:35Z",
       "source": "adzuna"
@@ -5109,7 +5338,7 @@
       "description": "Description Are you ready to make a meaningful impact at one of the world's most innovative financial institutions? At JPMorganChase, we combine cutting-edge technology with a culture of collaboration and continuous learning — empowering you to grow your career while solving real-world challenges at scale. As a Lead Software Engineer at JPMorganChase within the Reference Data Engineering team, you are a technical leader and a key contributor on an agile team, designing and delivering trusted ma…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5885928463?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B47470D350D0EB72E7DA3153D54E0396A07A30FE",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5885928463?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B47470D350D0EB72E7DA3153D54E0396A07A30FE",
       "featured": false,
       "date": "2026-09-16T10:55:21Z",
       "source": "adzuna"
@@ -5133,7 +5362,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Sr Lead Software Engineer at JPMorganChase within Enterprise Technology you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting critical technology solutions across multiple technical …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5885918330?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=5B7EDA0A4A88789FC44F1B30B17DAF434E9609DA",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5885918330?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5B7EDA0A4A88789FC44F1B30B17DAF434E9609DA",
       "featured": false,
       "date": "2026-09-16T10:43:45Z",
       "source": "adzuna"
@@ -5159,27 +5388,6 @@
       "source": "adzuna"
     },
     {
-      "id": "5877226335",
-      "title": "Lead Software Engineer - Java, AWS, Databricks",
-      "company": "JPMorganChase",
-      "logo": "JP",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£61k – £61k",
-      "tags": [
-        "AWS",
-        "Java"
-      ],
-      "description": "Description Are you ready to push the boundaries of what’s possible? At JPMorganChase, you’ll have the chance to make a real impact while growing your skills and advancing your career. We value creativity, collaboration, and a passion for technology. Join a team where your ideas matter and your contributions drive meaningful change. Experience the rewards of working in a supportive, forward-thinking environment. Job Summary: As a Lead Software Engineer in the Corporate Technology team, you will…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5877226335?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=5C386A7C1A2B9B12E1BAD9867FEB3234323108A9",
-      "featured": false,
-      "date": "2026-09-09T16:34:25Z",
-      "source": "adzuna"
-    },
-    {
       "id": "5872123974",
       "title": "AIML Python Developer - Software Engineer III",
       "company": "JPMorganChase",
@@ -5197,7 +5405,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within the Corporate Technology, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support …",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5872123974?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=B2400B4C18FB05BC1EBED30F52AE35D9A69E7F88",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5872123974?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=B2400B4C18FB05BC1EBED30F52AE35D9A69E7F88",
       "featured": false,
       "date": "2026-09-05T16:53:08Z",
       "source": "adzuna"
@@ -5215,7 +5423,7 @@
       "description": "Description Join JPMorganChase, where your engineering expertise powers decisions that matter on a global scale. As part of Markets Technology, you'll work alongside some of the brightest minds in the industry, building resilient, high-impact systems that support critical functions across the firm. We offer an environment where innovation is encouraged, growth is supported, and your contributions directly influence the product and business. As a Frontend Lead Software Engineer at JPMorgan Chase…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5870740059?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=D85A4F58A408BB2D4888493325010F7BDF42C443",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5870740059?se=yLVqYPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=D85A4F58A408BB2D4888493325010F7BDF42C443",
       "featured": false,
       "date": "2026-09-04T16:36:03Z",
       "source": "adzuna"
@@ -5255,7 +5463,7 @@
       "description": "Description Are you ready to shape the future of data engineering at JPMorganChase? Join a dynamic team where your unique skills will help build innovative solutions and contribute to a winning culture. You'll have opportunities for career growth, collaborate with talented professionals, and make a real impact on our business objectives. Your expertise will empower our teams and drive success across the firm. As a Software Engineer III at JPMorganChase within Investment Banking Data Products, y…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5869135111?se=0rH-rSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=BF53B2E033C9E6D0F198D39ACAB48E266889F1CC",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5869135111?se=gpu6XPkF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=BF53B2E033C9E6D0F198D39ACAB48E266889F1CC",
       "featured": false,
       "date": "2026-09-03T16:37:45Z",
       "source": "adzuna"
@@ -5277,7 +5485,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. As a Public Cloud Lead Software Engineer at JPMorgan Chase on the Calypso team, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting critical technology solutions across multiple technic…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5861224702?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5F8E4FEC392C5B5796B44CCFFAF129205300DA57",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5861224702?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=5F8E4FEC392C5B5796B44CCFFAF129205300DA57",
       "featured": false,
       "date": "2026-08-29T16:21:07Z",
       "source": "adzuna"
@@ -5295,7 +5503,7 @@
       "description": "About Us: LSEG (London Stock Exchange Group) is more than a diversified global financial markets infrastructure and data business. We are dedicated, open-access partners with a dedication to excellence in delivering the services our customers expect from us. With extensive experience, deep knowledge and worldwide presence across financial markets, we enable businesses and economies around the world to fund innovation, manage risk and create jobs. It's how we've contributed to supporting the fin…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5858213708?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=5A9F98EF89CB195666B1A9C13315B81ED26B4CC1",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5858213708?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=5A9F98EF89CB195666B1A9C13315B81ED26B4CC1",
       "featured": false,
       "date": "2026-08-27T12:56:50Z",
       "source": "adzuna"
@@ -5333,7 +5541,7 @@
       "description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5836847262?se=XOgEtSsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=3F155E3F66644F03FC4B33C09997CD11A41F0ECE",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5836847262?se=hgBgYvkF8hGNJvX3KmkhBA&utm_medium=api&utm_source=3e8468e0&v=3F155E3F66644F03FC4B33C09997CD11A41F0ECE",
       "featured": false,
       "date": "2026-08-11T16:29:21Z",
       "source": "adzuna"
@@ -5356,7 +5564,7 @@
       "description": "Description As a Lead Software Engineer at JPMorganChase within Corporate Technology, you are an integral part of an agile team that works to enhance, build, and deliver trusted market-leading technology products in a secure, stable, and scalable way. As a core technical contributor, you are responsible for conducting critical technology solutions across multiple technical areas within various business functions in support of the firm's business objectives. Job responsibilities Execute software…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5829339178?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=C0EB7B34B29A65F8A0D5065000AAE1283ECD69B9",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5829339178?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=C0EB7B34B29A65F8A0D5065000AAE1283ECD69B9",
       "featured": false,
       "date": "2026-08-05T17:52:14Z",
       "source": "adzuna"
@@ -5381,7 +5589,7 @@
       "description": "Description We have an exciting and rewarding opportunity for you to take your software engineering career to the next level. As a Software Engineer III at JPMorganChase within Risk Technology, you are a seasoned member of an agile team focused on designing and delivering trusted, market-leading technology products in a secure, stable, and scalable way. You bring technical depth across the full stack — from modern React and TypeScript frontends to Java and Spring Boot backend services — and you…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5829336170?se=lugbtCsF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=2B085D894F7212ECBCFE9411B377B50934471E95",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5829336170?se=vICRYfkF8hGtebFzYr6oPg&utm_medium=api&utm_source=3e8468e0&v=2B085D894F7212ECBCFE9411B377B50934471E95",
       "featured": false,
       "date": "2026-08-05T17:42:00Z",
       "source": "adzuna"
@@ -5401,7 +5609,7 @@
       "description": "Description Assume a vital position as a key member of a high-performing team that delivers infrastructure and performance excellence. This cloud support role will be instrumental in shaping the future at one of the world's largest and most influential companies — where your expertise drives real impact at scale. As a Lead Infrastructure Engineer at JPMorganChase within Cloud Foundational Services, you apply deep knowledge of software, applications, and technical processes within the infrastruc…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5825832661?se=aLIFsSsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=F8D9DD62203F48809AB17C04CDD8959938E49C6F",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5825832661?se=ji43X_kF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=F8D9DD62203F48809AB17C04CDD8959938E49C6F",
       "featured": false,
       "date": "2026-08-02T18:09:26Z",
       "source": "adzuna"
@@ -5419,7 +5627,7 @@
       "description": "Description We're looking for a hands-on DevOps / SRE engineer ready to take their career to new heights. Join the ranks of top talent at one of the world's most influential companies. As a Lead DevOps / SRE Engineer - Vice President at JPMorgan Chase within the International Private Bank (IPB) Technology Artificial Intelligence and Machine Learning (AIML) Team, you will own the automation, reliability, and production operations of our agentic AI and machine learning products. As the team takes…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5824428282?se=LJJYsCsF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=F2D8FDE11F13D8D38384C0FC62125E5B332E23A8",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5824428282?se=eLiWXvkF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3e8468e0&v=F2D8FDE11F13D8D38384C0FC62125E5B332E23A8",
       "featured": false,
       "date": "2026-08-01T18:25:53Z",
       "source": "adzuna"
@@ -5459,7 +5667,7 @@
       "description": "Description You’re ready to gain the skills and experience needed to grow within your role and advance your career — and we have the perfect software engineering opportunity for you. As a Software Engineer III at JPMorganChase, within the Treasury/Chief Investment Office (T/CIO), Corporate Technology team, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out cr…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5815361427?se=AK5DrSsF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=2F990E9BAC18C7328378524D78EC12E8C6EA184B",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5815361427?se=WiYDXPkF8hGAkc1hQwY3CA&utm_medium=api&utm_source=3e8468e0&v=2F990E9BAC18C7328378524D78EC12E8C6EA184B",
       "featured": false,
       "date": "2026-07-25T12:24:08Z",
       "source": "adzuna"
@@ -5479,7 +5687,7 @@
       "description": "Description Are you a senior Python engineer who wants to work at the intersection of data platforms and applied AI? This is your opportunity to join a small, high-impact team building something new from the ground up — where your decisions shape the architecture, not just the backlog. At JPMorganChase, we invest in engineers who are curious, pragmatic, and ready to grow into emerging technology stacks. As a Senior Lead Software Engineer at JPMorganChase within the Corporate Technology Data and…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5815357638?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=7BF5388C1E39206A170825207D08094507EACA78",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5815357638?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=7BF5388C1E39206A170825207D08094507EACA78",
       "featured": false,
       "date": "2026-07-25T12:19:17Z",
       "source": "adzuna"
@@ -5499,7 +5707,7 @@
       "description": "Description We have an opportunity to impact your career and provide an adventure where you can push the limits of what's possible. The Chief Data & Analytics Office (CDAO) at JPMorgan Chase is responsible for accelerating the firm’s data and analytics journey. This includes ensuring the quality, integrity, and security of the company's data, as well as leveraging this data to generate insights and drive decision-making. The CDAO is also responsible for developing and implementing solutions tha…",
       "requirements": [],
       "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5813654285?se=YmzgrisF8hGRdehcR2n-aA&utm_medium=api&utm_source=3e8468e0&v=4AA3E049DA3276767F242227428F1AFD534F4EEE",
+      "applyUrl": "https://www.adzuna.co.uk/jobs/land/ad/5813654285?se=6KdWXfkF8hGNgcpXESgjaQ&utm_medium=api&utm_source=3e8468e0&v=4AA3E049DA3276767F242227428F1AFD534F4EEE",
       "featured": false,
       "date": "2026-07-24T10:44:17Z",
       "source": "adzuna"
@@ -5674,90 +5882,6 @@
       "applyUrl": "https://www.adzuna.co.uk/jobs/details/5657686846?utm_medium=api&utm_source=3e8468e0",
       "featured": false,
       "date": "2026-03-07T16:13:47Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5657681439",
-      "title": "Principal Backend Developer (Java)",
-      "company": "Capco",
-      "logo": "CA",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "Hybrid",
-      "salary": "£85k – £85k",
-      "tags": [
-        "Java",
-        "Scala"
-      ],
-      "description": "Principal Backend Engineer – Java Location: Edinburgh (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Architect the next generation of financial platforms. Lead with Java expertise. Deliver impact at scale. The Role We’re looking for a Principal Backend Engineer (Java) to lead the architecture, design and delivery of secure, scalable, cloud-native platforms for global financial services clients. This is an opportunity to take ownership of complex engineering challenges, inf…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5657681439?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-03-07T16:01:49Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5656361946",
-      "title": "Senior Backend Engineer - Java",
-      "company": "Capco",
-      "logo": "CA",
-      "city": "Glasgow",
-      "category": "Engineering",
-      "type": "Hybrid",
-      "salary": "£64k – £64k",
-      "tags": [
-        "Java",
-        "Go",
-        "Scala"
-      ],
-      "description": "Senior Backend Engineer – Java Location: Glasgow (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Power the platforms behind modern finance. Shape cloud-native solutions with Java at their core. The Role We’re looking for a Senior Backend Engineer (Java) to help design, build and evolve the technology platforms powering modern financial services. Working with Tier 1 financial institutions, you’ll engineer robust, scalable, cloud-native applications using Java, Spring Boot an…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5656361946?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-03-06T15:58:10Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5654944186",
-      "title": "Senior Backend Engineer - Java",
-      "company": "Capco",
-      "logo": "CA",
-      "city": "Edinburgh",
-      "category": "Engineering",
-      "type": "Hybrid",
-      "salary": "£66k – £66k",
-      "tags": [
-        "Java",
-        "Scala"
-      ],
-      "description": "Senior Backend Engineer – Java Location: Edinburgh (Hybrid) | Practice Area: Technology & Engineering | Type: Permanent Power the platforms behind modern finance. Shape cloud-native solutions with Java at their core. The Role We’re looking for a Senior Backend Engineer (Java) to help design, build and evolve the technology platforms powering modern financial services. Working with Tier 1 financial institutions, you’ll engineer robust, scalable, cloud-native applications using Java, Spring Boot …",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5654944186?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-03-05T12:40:42Z",
-      "source": "adzuna"
-    },
-    {
-      "id": "5595647491",
-      "title": "Subsurface Data Manager",
-      "company": "Sword Group",
-      "logo": "SG",
-      "city": "Aberdeen",
-      "category": "Engineering",
-      "type": "On-site",
-      "salary": "£39k – £39k",
-      "tags": [
-        "Go"
-      ],
-      "description": "Sword is a leading provider of business technology solutions within the Energy, Public and Finance Sectors, driving transformational change within our clients. We use proven technology, specialist teams and domain expertise to build solid technical foundations across platforms, data, and business applications. We have a passion for using technology to solve business problems, working in partnership with our clients to help in achieving their goals. About the role: As the Subsurface Data Manager…",
-      "requirements": [],
-      "perks": [],
-      "applyUrl": "https://www.adzuna.co.uk/jobs/details/5595647491?utm_medium=api&utm_source=3e8468e0",
-      "featured": false,
-      "date": "2026-01-22T18:16:43Z",
       "source": "adzuna"
     }
   ]
